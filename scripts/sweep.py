@@ -50,7 +50,7 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "links.json"
-GOAL = Path.home() / "workspace" / "goals" / "travel-town-free-energy-link-site" / "hidden_files"
+GOAL = Path.home() / "workspace" / "goals" / "travel-town-free-energy-daily-site" / "hidden_files"
 SNAPS = GOAL / "snapshots"
 COLLOG = GOAL / "collection.log"
 PKT = timezone(timedelta(hours=5))
