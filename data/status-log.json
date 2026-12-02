@@ -1,12 +1,15 @@
 {
   "entries": [
     {
-      "amounts": [],
+      "amounts": [
+        10,
+        25
+      ],
       "date": "2026-12-02",
-      "energy": 0,
-      "last_drop": null,
-      "live": 0,
-      "new": 0
+      "energy": 125,
+      "last_drop": "2026-12-02",
+      "live": 7,
+      "new": 2
     }
   ]
 }

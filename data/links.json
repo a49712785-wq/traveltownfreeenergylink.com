@@ -1,1 +1,363 @@
-{"days":[],"expired":[],"holds":[],"updated":"2026-12-02T11:00:00+05:00"}
+{
+  "days": [
+    {
+      "date": "2026-12-02",
+      "links": [
+        {
+          "code": "6FBytNte_TWI",
+          "amount": 10,
+          "channel": "X",
+          "drop_date": "2026-12-01",
+          "posted_at": "2026-12-02T18:27:55+05:00",
+          "checked_at": "2026-12-02T18:27:55+05:00",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/6FBytNte_TWI",
+          "source_url": "https://allloot.com/travel-town-free-energy/",
+          "sources": [
+            "allloot",
+            "gamingroute",
+            "rollspingifts",
+            "thetechbasket"
+          ]
+        },
+        {
+          "code": "823z1Jvw_INS",
+          "amount": 15,
+          "channel": "Instagram",
+          "drop_date": "2026-12-01",
+          "posted_at": "2026-12-02T18:27:55+05:00",
+          "checked_at": "2026-12-02T18:27:55+05:00",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/823z1Jvw_INS",
+          "source_url": "https://allloot.com/travel-town-free-energy/",
+          "sources": [
+            "allloot",
+            "gamingroute",
+            "thetechbasket"
+          ]
+        },
+        {
+          "code": "93VoHhhy_WA",
+          "amount": 20,
+          "channel": "WhatsApp",
+          "drop_date": "2026-12-01",
+          "posted_at": "2026-12-02T18:27:55+05:00",
+          "checked_at": "2026-12-02T18:27:55+05:00",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/93VoHhhy_WA",
+          "source_url": "https://allloot.com/travel-town-free-energy/",
+          "sources": [
+            "allloot",
+            "thetechbasket"
+          ]
+        },
+        {
+          "code": "Hs7WRayP_WA",
+          "amount": 20,
+          "channel": "WhatsApp",
+          "drop_date": "2026-12-01",
+          "posted_at": "2026-12-02T18:27:55+05:00",
+          "checked_at": "2026-12-02T18:27:55+05:00",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/Hs7WRayP_WA",
+          "source_url": "https://allloot.com/travel-town-free-energy/",
+          "sources": [
+            "allloot",
+            "rollspingifts",
+            "thetechbasket"
+          ]
+        },
+        {
+          "code": "LHWpJX9k_TWI",
+          "amount": 10,
+          "channel": "X",
+          "drop_date": "2026-12-02",
+          "posted_at": "2026-12-02T18:27:55+05:00",
+          "checked_at": "2026-12-02T18:27:55+05:00",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/LHWpJX9k_TWI",
+          "source_url": "https://rollspingifts.com/travel-town-free-energy/",
+          "sources": [
+            "rollspingifts",
+            "thetechbasket"
+          ]
+        },
+        {
+          "code": "nYbs8Xfh_FCB",
+          "amount": 25,
+          "channel": "Facebook",
+          "drop_date": "2026-12-02",
+          "posted_at": "2026-12-02T18:27:55+05:00",
+          "checked_at": "2026-12-02T18:27:55+05:00",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/nYbs8Xfh_FCB",
+          "source_url": "https://rollspingifts.com/travel-town-free-energy/",
+          "sources": [
+            "rollspingifts",
+            "thetechbasket"
+          ]
+        },
+        {
+          "code": "qJq6U5OE_FCB",
+          "amount": 25,
+          "channel": "Facebook",
+          "drop_date": "2026-12-01",
+          "posted_at": "2026-12-02T18:27:55+05:00",
+          "checked_at": "2026-12-02T18:27:55+05:00",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/qJq6U5OE_FCB",
+          "source_url": "https://allloot.com/travel-town-free-energy/",
+          "sources": [
+            "allloot",
+            "gamingroute",
+            "rollspingifts",
+            "thetechbasket"
+          ]
+        }
+      ]
+    }
+  ],
+  "expired": [],
+  "holds": [
+    {
+      "code": "1s1fSWIS",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "3ZK7Vb1b_WAT",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "4cxY1Ogw",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "74BcAT3F",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "rollspingifts"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "823z1jvw",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "rollspingifts"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "BoSsNJXg",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "Ccet85mF",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "Ey9fxjci",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "Fe2iSH83",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "J5UKsaHa",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "NvyGdPnS",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "SdP3BKIu",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "Sf6Ey9Ly",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "V1uEgLLi",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "XRkZ6LCV",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "Z9ChbPnL",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "ac70IlV2",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "bwMo1Rag",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "gZIgpeP9",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "gdJYPIPu",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "thetechbasket"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "lv9mrZES",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "m19YMN8q",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "nDB3Y8b1",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "uX6ZUo5h",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    },
+    {
+      "code": "yc6m6sGJ",
+      "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-02"
+    }
+  ],
+  "updated": "2026-12-02T18:27:55+05:00"
+}
