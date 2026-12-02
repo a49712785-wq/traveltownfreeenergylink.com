@@ -40,12 +40,6 @@ EXPIRY_DAYS = 3
 REPORT_DIV = ('<div style="text-align:right;margin:-6px 4px 12px;font-size:.75rem">'
               '<a href="/contact/" style="color:var(--mut)">Report broken link</a></div>')
 
-AMOUNT_NOTE = ('<p class="amount-note">One honest note about the amounts: Moon Active does not '
-               'publish how much energy each link gives. The numbers on these cards — 10, 15, 20, '
-               'or 25, usually 20 — are reported amounts from the independent sources that list the links, '
-               'and sources sometimes disagree. We show them to help you pick which link to tap '
-               'first, not because the game states them.</p>')
-
 STILL_INTRO = ('<p style="font-size:.93rem;color:var(--mut)">These links dropped in the last two '
                'days and are still inside their roughly 3-day window. Start with the newest — an '
                'unclaimed link can still pay out even if it looks old, as long as it is inside the '
@@ -204,7 +198,6 @@ def build():
     inner += '<h3 class="subhead">\U0001f195 Today\'s drops</h3>\n'
     if today_str in groups:
         inner += "\n".join(card(l, today, now) for l in groups[today_str]) + "\n"
-        inner += AMOUNT_NOTE + "\n"
     else:
         inner += (f'<p class="slim-note">No new drops yet today ({fmt_short(today)}) '
                   f'\u2014 new links land here the moment they drop.</p>\n')
