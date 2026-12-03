@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Daily sweep for traveltownfreeenergylink.com.
 
-Fetches the 5 tracker pages (Rewavio, AllLoot, GamingRoute, TheTechBasket,
-RollSpinGifts), corroborates each code on >=2 INDEPENDENT trackers, checks
+Fetches the 4 tracker pages (AllLoot, GamingRoute, TheTechBasket,
+RollSpinGifts — Rewavio dropped 2026-12-03 after 15h of HTTP 404),
 liveness on the OFFICIAL SHORT-LINK host (travel-town-app.com), then
 rebuilds + pushes via scripts/build.py.
 
@@ -60,7 +60,6 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
 
 TRACKERS = {
-    "rewavio": "https://rewavio.com/travel-town-free-energy-links/",
     "allloot": "https://allloot.com/travel-town-free-energy/",
     "gamingroute": "https://gamingroute.com/travel-town-free-energy-links/",
     "thetechbasket": "https://thetechbasket.com/travel-town-free-energy/",
@@ -252,7 +251,7 @@ def parse_rollspingifts(html, today):
             out[base] = {"code": None, "amount": None, "reward": None, "date": d}
     return out
 
-PARSERS = {"rewavio": parse_rewavio, "allloot": parse_allloot,
+PARSERS = {"allloot": parse_allloot,
            "gamingroute": parse_gamingroute, "thetechbasket": parse_thetechbasket,
            "rollspingifts": parse_rollspingifts}
 
