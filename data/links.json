@@ -9,7 +9,7 @@
           "channel": "WhatsApp",
           "drop_date": "2026-12-03",
           "posted_at": "2026-12-04T03:55:24+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -26,7 +26,7 @@
           "channel": "Facebook",
           "drop_date": "2026-12-04",
           "posted_at": "2026-12-04T14:03:43+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -42,7 +42,7 @@
           "channel": "X",
           "drop_date": "2026-12-04",
           "posted_at": "2026-12-04T19:57:47+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -59,7 +59,7 @@
           "channel": "Instagram",
           "drop_date": "2026-12-03",
           "posted_at": "2026-12-04T19:57:47+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -76,7 +76,7 @@
           "channel": "WhatsApp",
           "drop_date": "2026-12-04",
           "posted_at": "2026-12-04T19:57:47+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -93,11 +93,45 @@
           "channel": "WhatsApp",
           "drop_date": "2026-12-03",
           "posted_at": "2026-12-04T19:57:47+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
           "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/fojEi4Sl_WA",
+          "source_url": "https://allloot.com/travel-town-free-energy/",
+          "sources": [
+            "allloot",
+            "thetechbasket"
+          ]
+        },
+        {
+          "code": "Y989c0E7_FCB",
+          "amount": 20,
+          "channel": "Facebook",
+          "drop_date": "2026-12-04",
+          "posted_at": "2026-12-04T23:50:52+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/Y989c0E7_FCB",
+          "source_url": "https://allloot.com/travel-town-free-energy/",
+          "sources": [
+            "allloot",
+            "thetechbasket"
+          ]
+        },
+        {
+          "code": "pCvI9PiT_INS",
+          "amount": 15,
+          "channel": "Instagram",
+          "drop_date": "2026-12-04",
+          "posted_at": "2026-12-04T23:50:52+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/pCvI9PiT_INS",
           "source_url": "https://allloot.com/travel-town-free-energy/",
           "sources": [
             "allloot",
@@ -115,7 +149,7 @@
           "channel": "Trading Group",
           "drop_date": "2026-12-02",
           "posted_at": "2026-12-03T03:55:37+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -132,7 +166,7 @@
           "channel": "Instagram",
           "drop_date": "2026-12-02",
           "posted_at": "2026-12-03T03:55:37+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -149,7 +183,7 @@
           "channel": "Facebook",
           "drop_date": "2026-12-03",
           "posted_at": "2026-12-03T17:56:01+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -165,7 +199,7 @@
           "channel": "WhatsApp",
           "drop_date": "2026-12-03",
           "posted_at": "2026-12-03T19:58:40+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -182,7 +216,7 @@
           "channel": "X",
           "drop_date": "2026-12-03",
           "posted_at": "2026-12-03T19:58:40+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -204,7 +238,7 @@
           "channel": "X",
           "drop_date": "2026-12-01",
           "posted_at": "2026-12-02T18:27:55+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -223,7 +257,7 @@
           "channel": "Instagram",
           "drop_date": "2026-12-01",
           "posted_at": "2026-12-02T18:27:55+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -241,7 +275,7 @@
           "channel": "WhatsApp",
           "drop_date": "2026-12-01",
           "posted_at": "2026-12-02T18:27:55+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -258,7 +292,7 @@
           "channel": "WhatsApp",
           "drop_date": "2026-12-01",
           "posted_at": "2026-12-02T18:27:55+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -276,7 +310,7 @@
           "channel": "X",
           "drop_date": "2026-12-02",
           "posted_at": "2026-12-02T18:27:55+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -293,7 +327,7 @@
           "channel": "Facebook",
           "drop_date": "2026-12-02",
           "posted_at": "2026-12-02T18:27:55+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -310,7 +344,7 @@
           "channel": "Facebook",
           "drop_date": "2026-12-01",
           "posted_at": "2026-12-02T18:27:55+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -329,7 +363,7 @@
           "channel": "WhatsApp",
           "drop_date": "2026-12-02",
           "posted_at": "2026-12-02T19:57:49+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -346,7 +380,7 @@
           "channel": "Facebook",
           "drop_date": "2026-12-02",
           "posted_at": "2026-12-02T19:57:49+05:00",
-          "checked_at": "2026-12-04T19:57:47+05:00",
+          "checked_at": "2026-12-04T23:50:52+05:00",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -362,6 +396,15 @@
   ],
   "expired": [],
   "holds": [
+    {
+      "code": "08WLovUB",
+      "first_seen": "2026-12-04",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-04"
+    },
     {
       "code": "1s1fSWIS",
       "first_seen": "2026-12-02",
@@ -383,6 +426,15 @@
     {
       "code": "5HMGRQsw",
       "first_seen": "2026-12-03",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-04"
+    },
+    {
+      "code": "9Mh6ivbP",
+      "first_seen": "2026-12-04",
       "reason": "single-source",
       "detail": [
         "allloot"
@@ -437,6 +489,15 @@
     {
       "code": "Ey9fxjci",
       "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-04"
+    },
+    {
+      "code": "FMcKZa3t",
+      "first_seen": "2026-12-04",
       "reason": "single-source",
       "detail": [
         "allloot"
@@ -543,6 +604,15 @@
       "last_seen": "2026-12-04"
     },
     {
+      "code": "TghYGwZr",
+      "first_seen": "2026-12-04",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-04"
+    },
+    {
       "code": "V1uEgLLi",
       "first_seen": "2026-12-02",
       "reason": "single-source",
@@ -552,8 +622,8 @@
       "last_seen": "2026-12-04"
     },
     {
-      "code": "XRkZ6LCV",
-      "first_seen": "2026-12-02",
+      "code": "X8V3VbfG",
+      "first_seen": "2026-12-04",
       "reason": "single-source",
       "detail": [
         "allloot"
@@ -561,8 +631,8 @@
       "last_seen": "2026-12-04"
     },
     {
-      "code": "Y989c0E7",
-      "first_seen": "2026-12-04",
+      "code": "XRkZ6LCV",
+      "first_seen": "2026-12-02",
       "reason": "single-source",
       "detail": [
         "allloot"
@@ -606,8 +676,44 @@
       "last_seen": "2026-12-04"
     },
     {
+      "code": "eS44adZR",
+      "first_seen": "2026-12-04",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-04"
+    },
+    {
+      "code": "eU87LK98",
+      "first_seen": "2026-12-04",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-04"
+    },
+    {
+      "code": "flNxjU4H",
+      "first_seen": "2026-12-04",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-04"
+    },
+    {
       "code": "gZIgpeP9",
       "first_seen": "2026-12-02",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-04"
+    },
+    {
+      "code": "kELmur3T",
+      "first_seen": "2026-12-04",
       "reason": "single-source",
       "detail": [
         "allloot"
@@ -651,15 +757,6 @@
       "last_seen": "2026-12-04"
     },
     {
-      "code": "pCvI9PiT",
-      "first_seen": "2026-12-04",
-      "reason": "single-source",
-      "detail": [
-        "allloot"
-      ],
-      "last_seen": "2026-12-04"
-    },
-    {
       "code": "pcvi9pit",
       "first_seen": "2026-12-04",
       "reason": "single-source",
@@ -678,6 +775,24 @@
       "last_seen": "2026-12-04"
     },
     {
+      "code": "qfZ34hoJ",
+      "first_seen": "2026-12-04",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-04"
+    },
+    {
+      "code": "qrXyEisn",
+      "first_seen": "2026-12-04",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-04"
+    },
+    {
       "code": "uX6ZUo5h",
       "first_seen": "2026-12-02",
       "reason": "single-source",
@@ -689,6 +804,15 @@
     {
       "code": "wDUEsTgP",
       "first_seen": "2026-12-03",
+      "reason": "single-source",
+      "detail": [
+        "allloot"
+      ],
+      "last_seen": "2026-12-04"
+    },
+    {
+      "code": "wNNHnlNx",
+      "first_seen": "2026-12-04",
       "reason": "single-source",
       "detail": [
         "allloot"
@@ -723,5 +847,5 @@
       "last_seen": "2026-12-04"
     }
   ],
-  "updated": "2026-12-04T19:57:47+05:00"
+  "updated": "2026-12-04T23:50:52+05:00"
 }
