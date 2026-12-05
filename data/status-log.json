@@ -2,11 +2,14 @@
   "entries": [
     {
       "date": "2026-12-05",
-      "new": 1,
-      "live": 18,
-      "energy": 275,
+      "new": 4,
+      "live": 21,
+      "energy": 320,
       "amounts": [
-        25
+        25,
+        15,
+        10,
+        20
       ],
       "last_drop": "2026-12-05"
     },
