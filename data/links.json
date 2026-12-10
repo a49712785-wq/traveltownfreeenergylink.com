@@ -19,6 +19,22 @@
             "rollspingifts",
             "thetechbasket"
           ]
+        },
+        {
+          "code": "eHPbWVS6_FCB",
+          "amount": null,
+          "channel": "Facebook",
+          "drop_date": "2026-12-10",
+          "posted_at": "2026-12-10T14:03:23+05:00",
+          "checked_at": "2026-12-10T14:03:23+05:00",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/eHPbWVS6_FCB",
+          "source_url": "https://www.facebook.com/TravelTownGame/",
+          "sources": [
+            "browser:Official Facebook post"
+          ]
         }
       ]
     },
@@ -1295,5 +1311,5 @@
       "last_seen": "2026-12-10"
     }
   ],
-  "updated": "2026-12-10T13:59:09+05:00"
+  "updated": "2026-12-10T14:03:23+05:00"
 }
