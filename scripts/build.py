@@ -148,7 +148,7 @@ def card(l, now):
     if a is not None:
         amt_html = f'{a} Energy <span>(reported)</span>'
     else:
-        amt_html = f'{reward}'
+        amt_html = 'Energy link <span>(amount not stated)</span>'
     hl = hours_left(l["drop_date"], now)
     exp_pill = (f'<span class="pill exp2">\u23f3 expires in ~{hl}h</span>' if hl > 0
                 else '<span class="pill exp2">\u23f3 expires today</span>')
