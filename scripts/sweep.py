@@ -53,7 +53,14 @@ DATA = ROOT / "data" / "links.json"
 GOAL = Path.home() / "workspace" / "goals" / "travel-town-free-energy-daily-site" / "hidden_files"
 SNAPS = GOAL / "snapshots"
 COLLOG = GOAL / "collection.log"
-PKT = timezone(timedelta(hours=5))
+PKT = timezone(timedelta(hours=5))   # owner-facing log clock only
+UTC = timezone.utc
+
+def now_utc():
+    return datetime.now(UTC)
+
+def iso_z(dt):
+    return dt.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
 EXPIRY_DAYS = 3
 BRANCH = "main"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -90,7 +97,8 @@ def log(line):
     try:
         GOAL.mkdir(parents=True, exist_ok=True)
         with open(COLLOG, "a") as f:
-            f.write(f"{datetime.now(PKT).strftime('%Y-%m-%d %H:%M PKT')} {line}\n")
+            n = now_utc()
+            f.write(f"{n.astimezone(PKT).strftime('%Y-%m-%d %H:%M PKT')} ({n.strftime('%H:%M')}Z) {line}\n")
     except Exception as e:
         print(f"  [log failed: {e}]")
 
@@ -246,7 +254,7 @@ def parse_rollspingifts(html, today):
                     ts = int(em.group(1))
                     if ts > 10 ** 12:  # milliseconds
                         ts //= 1000
-                    exp = datetime.fromtimestamp(ts, tz=PKT).date()
+                    exp = datetime.fromtimestamp(ts, tz=UTC).date()
                     d = exp - timedelta(days=EXPIRY_DAYS)
             out[base] = {"code": None, "amount": None, "reward": None, "date": d}
     return out
@@ -257,7 +265,7 @@ PARSERS = {"allloot": parse_allloot,
 
 # ---------------------------------------------------------------- sweep
 def sweep(run):
-    now = datetime.now(PKT)
+    now = now_utc()
     today = now.date()
     today_str = today.strftime("%Y-%m-%d")
     data = json.loads(DATA.read_text())
@@ -342,8 +350,8 @@ def sweep(run):
         new_links.append({
             "code": full, "amount": amount, "channel": channel,
             "drop_date": drop.strftime("%Y-%m-%d"),
-            "posted_at": now.strftime("%Y-%m-%dT%H:%M:%S+05:00"),
-            "checked_at": now.strftime("%Y-%m-%dT%H:%M:%S+05:00"),
+            "posted_at": iso_z(now),
+            "checked_at": iso_z(now),
             "last_status": "ok", "reward": reward,
             "source": "official gift link", "url": API.format(full),
             "source_url": TRACKERS[sorted(slot["trackers"])[0]],
@@ -360,7 +368,7 @@ def sweep(run):
             ok, _ = resolve_short(base_of(l["code"]))
             rechecked += 1
             if ok:
-                l["checked_at"] = now.strftime("%Y-%m-%dT%H:%M:%S+05:00")
+                l["checked_at"] = iso_z(now)
                 l["last_status"] = "ok"
             else:
                 l["last_status"] = "dead"
@@ -379,13 +387,14 @@ def sweep(run):
         data.setdefault("expired", []).extend(pruned)
         data["days"] = kept_days
 
-    # insert new links into today's bucket
-    if new_links:
-        bucket = next((d for d in data["days"] if d["date"] == today_str), None)
+    # insert new links into their drop-date buckets (UTC drop days)
+    for l in new_links:
+        bucket = next((d for d in data["days"] if d["date"] == l["drop_date"]), None)
         if bucket is None:
-            bucket = {"date": today_str, "links": []}
+            bucket = {"date": l["drop_date"], "links": []}
             data["days"].append(bucket)
-        bucket["links"].extend(new_links)
+        bucket["links"].append(l)
+    if new_links:
         data["days"].sort(key=lambda d: d["date"], reverse=True)
 
     # holds (single-source / conflicts) — refresh, keep first_seen
@@ -397,7 +406,7 @@ def sweep(run):
                   "last_seen": today_str})
         holds_out.append(h)
     data["holds"] = holds_out
-    data["updated"] = now.strftime("%Y-%m-%dT%H:%M:%S+05:00")
+    data["updated"] = iso_z(now)
 
     n_live = sum(1 for d in data["days"] for l in d["links"]
                  if today - datetime.strptime(l["drop_date"], "%Y-%m-%d").date()
@@ -453,7 +462,7 @@ def add(args):
     p.add_argument("--source-url", default="")
     p.add_argument("--posted-at", default=None)  # YYYY-MM-DD
     a = p.parse_args(args)
-    now = datetime.now(PKT)
+    now = now_utc()
     today = now.date()
     base = base_of(a.code)
     ok, full = resolve_short(base)
@@ -465,22 +474,28 @@ def add(args):
            for l in d.get("links", [])):
         print(f"  {full}: already live — not duplicated")
         return
-    drop = a.posted_at or today.strftime("%Y-%m-%d")
+    if a.posted_at:
+        _p = datetime.fromisoformat(a.posted_at.replace("Z", "+00:00"))
+        if _p.tzinfo is None:
+            _p = _p.replace(tzinfo=UTC)
+        drop = _p.astimezone(UTC).strftime("%Y-%m-%d")
+    else:
+        drop = today.strftime("%Y-%m-%d")
     if today - datetime.strptime(drop, "%Y-%m-%d").date() > timedelta(days=1):
         print(f"  {full}: drop {drop} older than yesterday — backfill guard, NOT added")
         return
     entry = {"code": full, "amount": a.amount, "channel": a.channel,
-             "drop_date": drop, "posted_at": now.strftime("%Y-%m-%dT%H:%M:%S+05:00"),
-             "checked_at": now.strftime("%Y-%m-%dT%H:%M:%S+05:00"),
+             "drop_date": drop, "posted_at": iso_z(now),
+             "checked_at": iso_z(now),
              "last_status": "ok", "reward": "Free Energy",
              "source": "official gift link", "url": API.format(full),
              "source_url": a.source_url, "sources": ["browser:" + a.source]}
-    bucket = next((d for d in data["days"] if d["date"] == today.strftime("%Y-%m-%d")), None)
+    bucket = next((d for d in data["days"] if d["date"] == drop), None)
     if bucket is None:
-        bucket = {"date": today.strftime("%Y-%m-%d"), "links": []}
+        bucket = {"date": drop, "links": []}
         data["days"].append(bucket)
     bucket["links"].append(entry)
-    data["updated"] = now.strftime("%Y-%m-%dT%H:%M:%S+05:00")
+    data["updated"] = iso_z(now)
     DATA.write_text(json.dumps(data, indent=2) + "\n")
     subprocess.run([sys.executable, str(ROOT / "scripts" / "build.py")], check=True)
     subprocess.run(["git", "add", "-A"], cwd=ROOT, check=True)

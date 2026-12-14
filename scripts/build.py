@@ -1,30 +1,33 @@
 #!/usr/bin/env python3
 """Daily build for traveltownfreeenergylink.com — Seaside Teal & Sand.
 
-Reads data/links.json + data/status-log.json, regenerates index.html by
-replacing ONLY the dynamic regions (title month, meta description, hero,
-live badge, link board, trustbar, Daily Energy Log). Everything else —
+Reads data/links.json, regenerates index.html by replacing ONLY the
+dynamic regions (title month, meta description, hero, live badge, link
+board, trustbar, Daily Energy Log, freshness stamps). Everything else —
 CSS, claim steps, why-it-failed, energy numbers, sources, safety box,
 FAQ, methodology strip, footer — is never touched, so the design cannot
 drift.
 
-Run:  python3 scripts/build.py        (from the repo root)
-Design contract (owner pick, Dec 2 2026 — Option 1 Seaside Teal):
-  - COMPACT HERO: short H1 + date pill + total on ONE line;
-    last-checked line visible in the hero.
-  - "Today's drops" empty = one slim seafoam line, never a big box.
-  - Cards: teal bolt disc + coral Claim pill, amount (reported) + date
-    + "checked Xh ago" + channel + "src: official gift link" +
-    "expires in ~Xh" pill.
-  - Public copy NEVER says "tracker"/"corroborated".
+Time model (owner, Dec 14 2026): ALL day logic is UTC. The audience is
+Tier-1 (US/UK/EU), so the page never shows PKT. Drop dates are UTC
+dates; the hero date follows the newest drop batch ("Fresh energy
+links" once the new UTC day's first link lands, "Latest energy drops"
+until then, never an empty today-block). Checked/updated stamps render
+as <time datetime="...Z"> with UTC text for Google/no-JS, rewritten to
+the visitor's local time by a small script. Reports to the owner stay
+in PKT clock terms (sweep log is dual-stamped).
 
-Expiry: a link is live while today <= drop_date + 3 days. The build does
-NOT move checked_at — only the sweep updates it when it actually
-re-checks liveness, so a plain rebuild of unchanged data is
-byte-identical.
+Expiry: a link is live while UTC today <= drop_date + 3 days; the
+window ends 23:59 UTC on the expiry day. The build does NOT move
+checked_at — only the sweep updates it when it actually re-checks
+liveness, so a plain rebuild of unchanged data is byte-identical.
+
+Run:  python3 scripts/build.py        (from the repo root)
+Test: TT_NOW_UTC=2026-12-15T01:00:00Z python3 scripts/build.py
 """
 import json
 import math
+import os
 import re
 import sys
 from datetime import datetime, timedelta, timezone
@@ -34,20 +37,44 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "links.json"
 LOG = ROOT / "data" / "status-log.json"
 OUT = ROOT / "index.html"
-PKT = timezone(timedelta(hours=5))
+SITEMAP = ROOT / "sitemap.xml"
+UTC = timezone.utc
+PKT_LEGACY = timezone(timedelta(hours=5))   # pre-UTC stamps were naive PKT
 EXPIRY_DAYS = 3
 
 REPORT_DIV = ('<div style="text-align:right;margin:-6px 4px 12px;font-size:.75rem">'
               '<a href="/contact/" style="color:var(--mut)">Report broken link</a></div>')
 
-STILL_INTRO = ('<p style="font-size:.93rem;color:var(--mut)">These links dropped in the last two '
-               'days and are still inside their roughly 3-day window. Start with the newest — an '
+STILL_INTRO = ('<p style="font-size:.93rem;color:var(--mut)">These links dropped in the last few '
+               'days and are still inside their roughly 3-day window. Start with the newest. An '
                'unclaimed link can still pay out even if it looks old, as long as it is inside the '
                'window. We prune this list on day four.</p>')
 
 STILL_NOTE = ('<p style="font-size:.93rem;color:var(--mut)">If a link here does nothing, the most '
-              'likely reason is that you already claimed it — each link works once per account. '
+              'likely reason is that you already claimed it. Each link works once per account. '
               'The other reasons are in the "why didn\'t it work" box below.</p>')
+
+REL_TIME_JS = """<script>
+(function(){
+  function fmt(d){
+    var months=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    var h=d.getHours(), m=("0"+d.getMinutes()).slice(-2);
+    var ap=h>=12?"PM":"AM"; h=h%12||12;
+    return months[d.getMonth()]+" "+d.getDate()+", "+h+":"+m+" "+ap+" your time";
+  }
+  document.querySelectorAll("time[data-local]").forEach(function(el){
+    var d=new Date(el.getAttribute("datetime"));
+    if(!isNaN(d)) el.textContent=fmt(d);
+  });
+})();
+</script>"""
+
+
+def now_utc():
+    override = os.environ.get("TT_NOW_UTC")
+    if override:
+        return datetime.fromisoformat(override.replace("Z", "+00:00")).astimezone(UTC)
+    return datetime.now(UTC)
 
 
 def fmt_long(d):
@@ -59,8 +86,13 @@ def fmt_med(d):
 def fmt_short(d):
     return d.strftime("%b %-d")             # Dec 2
 
-def fmt_time(dt):
-    return dt.strftime("%I:%M %p PKT")      # 01:53 PM PKT
+def iso_z(dt):
+    return dt.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+def time_tag(dt):
+    """<time> with UTC text; JS rewrites to visitor-local."""
+    txt = dt.astimezone(UTC).strftime("%b %-d, %Y, %I:%M %p UTC")
+    return f'<time datetime="{iso_z(dt)}" data-local>{txt}</time>'
 
 def amt(l):
     """Amount as int or None — data stores ints; None means no reported amount."""
@@ -74,8 +106,10 @@ def amt(l):
 
 def parse_dt(s):
     try:
-        dt = datetime.fromisoformat(s)
-        return dt.replace(tzinfo=PKT) if dt.tzinfo is None else dt
+        dt = datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=PKT_LEGACY)
+        return dt.astimezone(UTC)
     except (ValueError, TypeError):
         return None
 
@@ -97,12 +131,12 @@ def hours_ago(checked, now):
     return f"{h}h ago"
 
 def hours_left(drop_date, now):
-    """Hours until the end of the expiry day (drop + 3 days, 23:59 PKT)."""
-    end = datetime.combine(expiry_date(drop_date), datetime.max.time()).replace(tzinfo=PKT)
+    """Hours until the end of the expiry day (drop + 3 days, 23:59 UTC)."""
+    end = datetime.combine(expiry_date(drop_date), datetime.max.time()).replace(tzinfo=UTC)
     h = math.ceil((end - now).total_seconds() / 3600)
     return max(h, 0)
 
-def card(l, today, now):
+def card(l, now):
     drop = datetime.strptime(l["drop_date"], "%Y-%m-%d").date()
     checked = parse_dt(l.get("checked_at", ""))
     ago = hours_ago(checked, now)
@@ -137,8 +171,7 @@ def card(l, today, now):
 
 def build():
     data = json.loads(DATA.read_text())
-    slog = json.loads(LOG.read_text())
-    now = datetime.now(PKT)
+    now = now_utc()
     today = now.date()
     today_str = today.strftime("%Y-%m-%d")
 
@@ -147,44 +180,50 @@ def build():
                   key=lambda l: l.get("drop_date", ""), reverse=True)
     n_live = len(live)
     total = sum(amt(l) or 0 for l in live)
-    today_links = [l for l in live if l.get("drop_date") == today_str]
-    today_energy = sum(amt(l) or 0 for l in today_links)
-    last_drop = max((l["drop_date"] for l in live), default=None)
+    batch_date = max((l["drop_date"] for l in live), default=None)
+    batch = [l for l in live if l.get("drop_date") == batch_date] if batch_date else []
+    batch_energy = sum(amt(l) or 0 for l in batch)
+    batch_is_today = batch_date == today_str
 
-    # ---- status log: upsert today (update in place to keep key order) ----
-    entries = {e["date"]: e for e in slog.get("entries", []) if e.get("date")}
-    today_entry = entries.get(today_str, {"date": today_str})
-    today_entry.update({
-        "new": len(today_links),
-        "live": n_live,
-        "energy": total,
-        "amounts": [amt(l) for l in today_links if amt(l) is not None],
-        "last_drop": last_drop,
-    })
-    entries[today_str] = today_entry
-    ordered = [entries[k] for k in sorted(entries, reverse=True)][:30]
-    LOG.write_text(json.dumps({"entries": ordered}, indent=2) + "\n")
+    # ---- status log: real drop days only, derived from the buckets ----
+    by_day = {}
+    for l in all_links:
+        by_day.setdefault(l["drop_date"], []).append(l)
+    entries = []
+    for dstr in sorted(by_day, reverse=True)[:30]:
+        links = by_day[dstr]
+        entries.append({
+            "date": dstr,
+            "new": len(links),
+            "energy": sum(amt(l) or 0 for l in links),
+            "amounts": [amt(l) for l in links if amt(l) is not None],
+        })
+    LOG.write_text(json.dumps({"entries": entries}, indent=2) + "\n")
 
     # ---- hero ----
     if n_live == 0:
-        sub = "No live links right now \u2014 check back after the next official drop."
-    elif today_links:
-        s = "s" if len(today_links) != 1 else ""
-        sub = (f"{len(today_links)} new link{s} today ({today_energy} energy) "
-               f"\u2014 {n_live} verified links live")
+        sub = "No live links right now. Check back after the next official drop."
+        hero_date = today
+    elif batch_is_today:
+        s = "s" if len(batch) != 1 else ""
+        b_energy = f" ({batch_energy} energy, reported)" if batch_energy else ""
+        sub = (f"{len(batch)} new link{s} today{b_energy}. "
+               f"{n_live} verified links live ({total} energy, reported).")
+        hero_date = today
     else:
-        sub = (f"{n_live} verified links from {fmt_short(datetime.strptime(last_drop, '%Y-%m-%d').date())} "
-               f"\u2014 no new drops yet today")
+        b_energy = f" ({batch_energy} energy, reported)" if batch_energy else ""
+        sub = (f"{n_live} verified links live ({total} energy, reported). Latest drops "
+               f"{fmt_short(datetime.strptime(batch_date, '%Y-%m-%d').date())}{b_energy}.")
+        hero_date = datetime.strptime(batch_date, "%Y-%m-%d").date()
 
     updated = parse_dt(data.get("updated", ""))
-    upd_str = (f"{fmt_long(updated.date())} at {fmt_time(updated)}"
-               if updated else "not checked yet")
+    upd_html = time_tag(updated) if updated else "not checked yet"
     hero = (f'<div class="hero">\n'
             f'<h1>Travel Town Free Energy Today</h1>\n'
-            f'<p class="hero-date">\U0001f4c5 {fmt_long(today)}</p>\n'
+            f'<p class="hero-date">\U0001f4c5 {fmt_long(hero_date)}</p>\n'
             f'<p class="bigtotal-line">\u26a1 <b>{total}</b> ENERGY STILL LIVE</p>\n'
             f'<p class="bigtotal-sub">{sub}</p>\n'
-            f'<p class="hero-checked">Last checked {upd_str} \u00b7 checked 7\u00d7 a day</p>\n'
+            f'<p class="hero-checked">Last checked {upd_html} \u00b7 checked around the clock</p>\n'
             f'</div>')
 
     # ---- board ----
@@ -194,32 +233,32 @@ def build():
     inner = ""
     if n_live > 0:
         inner += (f'<p style="font-size:1.05rem;font-weight:700;color:var(--ink)">'
-                  f'\u26a1 {total} energy live today (reported)</p>\n')
-    inner += '<h3 class="subhead">\U0001f195 Today\'s drops</h3>\n'
-    if today_str in groups:
-        inner += "\n".join(card(l, today, now) for l in groups[today_str]) + "\n"
-    else:
-        inner += (f'<p class="slim-note">No new drops yet today ({fmt_short(today)}) '
-                  f'\u2014 new links land here the moment they drop.</p>\n')
-    older = [d for d in sorted(groups, reverse=True) if d != today_str]
-    inner += '<h3 class="subhead">Still live from the last two days</h3>\n'
-    if older:
-        inner += STILL_INTRO + "\n"
-        for dstr in older:
-            inner += "\n".join(card(l, today, now) for l in groups[dstr]) + "\n"
-        inner += STILL_NOTE + "\n"
-    else:
-        if n_live == 0:
-            inner += ('<div class="empty">Today\u2019s links are being checked right now.<br>'
-                      'New verified links appear here as soon as they drop. Check back soon.</div>\n')
+                  f'\u26a1 {total} energy live right now (reported)</p>\n')
+        if batch_is_today:
+            inner += (f'<h3 class="subhead">\U0001f195 Fresh energy links: '
+                      f'{fmt_short(today)}</h3>\n')
         else:
-            inner += '<p class="slim-note">No still-active links right now.</p>\n'
+            inner += (f'<h3 class="subhead">Latest energy drops '
+                      f'({fmt_short(datetime.strptime(batch_date, "%Y-%m-%d").date())})</h3>\n')
+        inner += "\n".join(card(l, now) for l in groups[batch_date]) + "\n"
+        older = [d for d in sorted(groups, reverse=True) if d != batch_date]
+        inner += '<h3 class="subhead">Still active from earlier drops</h3>\n'
+        if older:
+            inner += STILL_INTRO + "\n"
+            for dstr in older:
+                inner += "\n".join(card(l, now) for l in groups[dstr]) + "\n"
+            inner += STILL_NOTE + "\n"
+        else:
+            inner += '<p class="slim-note">No earlier links still active right now.</p>\n'
+    else:
+        inner += ('<div class="empty">Today\u2019s links are being checked right now.<br>'
+                  'New verified links appear here as soon as they drop. Check back soon.</div>\n')
     board = '<div class="links">\n' + inner.rstrip("\n") + "\n" + REPORT_DIV + "\n</div>"
 
     trustbar = (f'<div class="trust-after">\n'
-                f'<div class="trustbar">\u2713 Updated <b>{upd_str}</b> &nbsp;\u00b7&nbsp; <b>{n_live}</b> '
+                f'<div class="trustbar">\u2713 Updated <b>{upd_html}</b> &nbsp;\u00b7&nbsp; <b>{n_live}</b> '
                 f'links checked &nbsp;\u00b7&nbsp; <b>{n_live}</b> live<br>'
-                f'<span style="font-size:.78rem">\U0001f516 Bookmark this page \u2014 new verified '
+                f'<span style="font-size:.78rem">\U0001f516 Bookmark this page. New verified '
                 f'links land here the moment they drop.</span></div>\n'
                 f'<p class="method">Every link below was checked on Moon Active\'s official reward '
                 f'host before publishing. <a href="/methodology/">How we verify \u2192</a></p>\n'
@@ -228,26 +267,14 @@ def build():
                 f'</div>')
 
     log_lines = ""
-    for e in ordered[:7]:
+    for e in entries[:7]:
         ds = fmt_short(datetime.strptime(e["date"], "%Y-%m-%d").date())
-        if e.get("new"):
-            amts = ", ".join(str(a) for a in e.get("amounts", []))
-            tail = f" \u2014 {e.get('energy', 0)} energy ({amts})" if amts else \
-                f" \u2014 {e.get('energy', 0)} energy"
-            log_lines += (f'<div class="logline"><b>{ds}:</b> {e["new"]} new link'
-                          f'{"s" if e["new"] != 1 else ""}{tail}</div>\n')
-        else:
-            if e.get("live"):
-                ld = e.get("last_drop")
-                ld_s = fmt_short(datetime.strptime(ld, "%Y-%m-%d").date()) if ld else ""
-                log_lines += (f'<div class="logline"><b>{ds}:</b> No new drops yet \u2014 '
-                              f'{e["live"]} links from {ld_s} still live, re-verified '
-                              f'\u2713 ({e.get("energy", 0)} energy)</div>\n')
-            else:
-                log_lines += (f'<div class="logline"><b>{ds}:</b> No new drops yet \u2014 '
-                              f'no live links right now.</div>\n')
+        amts = ", ".join(str(a) for a in e.get("amounts", []))
+        tail = f": {e['energy']} energy ({amts})" if amts else ""
+        log_lines += (f'<div class="logline"><b>{ds}:</b> {e["new"]} new link'
+                      f'{"s" if e["new"] != 1 else ""}{tail}</div>\n')
     if not log_lines:
-        log_lines = (f'<div class="logline"><b>{fmt_short(today)}:</b> Site launched \u2014 link '
+        log_lines = (f'<div class="logline"><b>{fmt_short(today)}:</b> Site launched. Link '
                      f'board opens empty; first sweep runs at the live step.</div>\n')
 
     # ---- replace regions in the live file (assert each anchor once) ----
@@ -259,23 +286,17 @@ def build():
         assert n == 1, f"{name}: anchor found {n}x (expected 1)"
         html = re.sub(pat, repl, html, count=1, flags=re.S)
 
-    # 1. title month (3x: <title>, og:title, twitter:title)
+    # 1. title month (3x: <title>, og:title, twitter:title) — batch month
     n = len(re.findall(r"Travel Town Free Energy Links \| [A-Za-z]+ \d{4}", html))
     assert n == 3, f"title anchor found {n}x (expected 3)"
     html = re.sub(r"Travel Town Free Energy Links \| [A-Za-z]+ \d{4}",
-                  f"Travel Town Free Energy Links | {today.strftime('%B %Y')}", html)
-    # 2. meta description (2x: meta + og + twitter = 3x, same text)
-    if n_live == 0:
-        meta = ("Claim today's Travel Town free energy links \u2014 no links live yet. "
-                "Only official Moon Active links, updated 7\u00d7 a day.")
-    else:
-        meta = (f"Claim today's Travel Town free energy links \u2014 {len(today_links)} new "
-                f"links, {total} energy still live, checked {fmt_time(now)}. Only official "
-                f"Moon Active links, updated 7\u00d7 a day.")
-    m = len(re.findall("Claim today's Travel Town free energy links \u2014 [^\"]*?Only official Moon Active links, updated 7\u00d7 a day\\.", html))
+                  f"Travel Town Free Energy Links | {hero_date.strftime('%B %Y')}", html)
+    # 2. meta description (3x, same text) — no counts, no clock times
+    meta = ("Claim today's Travel Town free energy links. Only official Moon Active "
+            "links, checked around the clock. Tap Claim on your phone, no login needed.")
+    m = len(re.findall(r"Claim today's Travel Town free energy links[^\"]*", html))
     assert m == 3, f"meta anchor found {m}x (expected 3)"
-    html = re.sub("Claim today's Travel Town free energy links \u2014 [^\"]*?Only official Moon Active links, updated 7\u00d7 a day\\.",
-                  meta, html)
+    html = re.sub(r"Claim today's Travel Town free energy links[^\"]*", meta, html)
     # 3. hero block
     sub_once(r'<!-- @HERO-START -->.*?<!-- @HERO-END -->',
              f'<!-- @HERO-START -->\n{hero}\n<!-- @HERO-END -->', "hero")
@@ -291,11 +312,31 @@ def build():
     # 7. daily energy log lines
     sub_once(r'(<h2>📅 Daily Energy Log</h2>\n).*?(\n</div>\n<!-- @LOG-END -->)',
              lambda m: m.group(1) + log_lines.rstrip("\n") + m.group(2), "log")
+    # 8. freshness stamps: og:updated_time + WebPage dateModified
+    if updated:
+        sub_once(r'<meta property="og:updated_time" content="[^"]*">',
+                 f'<meta property="og:updated_time" content="{iso_z(updated)}">',
+                 "og:updated_time")
+        sub_once(r'"dateModified":"[^"]*"',
+                 f'"dateModified":"{iso_z(updated)}"', "dateModified")
+    # 9. local-time rewrite script (once, before </body>)
+    if "data-local" not in html.split("</body>")[0].split("querySelectorAll")[-1]:
+        pass
+    if "time[data-local]" not in html:
+        html = html.replace("</body>", REL_TIME_JS + "\n</body>", 1)
 
     OUT.write_text(html)
+
+    # ---- sitemap: homepage lastmod follows the build (UTC date) ----
+    sm = SITEMAP.read_text()
+    home = r"(<loc>https://traveltownfreeenergylink\.com/</loc>)(?:<lastmod>[^<]*</lastmod>)?"
+    assert len(re.findall(home, sm)) == 1, "sitemap homepage anchor"
+    sm = re.sub(home, rf"\1<lastmod>{today_str}</lastmod>", sm)
+    SITEMAP.write_text(sm)
+
     print(f"built {OUT} ({len(html)} bytes, {n_live} live links, {total} energy, "
-          f"{len(today_links)} new today)")
-    return {"live": n_live, "total": total, "new_today": len(today_links)}
+          f"batch {batch_date} ({len(batch)} links), today {today_str})")
+    return {"live": n_live, "total": total, "batch": batch_date}
 
 
 if __name__ == "__main__":
