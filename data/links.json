@@ -53,6 +53,22 @@
             "allloot",
             "thetechbasket"
           ]
+        },
+        {
+          "code": "cYuffJOx_FCB",
+          "amount": null,
+          "channel": "Facebook",
+          "drop_date": "2026-12-14",
+          "posted_at": "2026-12-14T14:06:23+05:00",
+          "checked_at": "2026-12-14T14:06:23+05:00",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/cYuffJOx_FCB",
+          "source_url": "https://www.facebook.com/TravelTownGame/posts/pfbid0LAZ6qbm1m4aJfEYc1zY2k9BS8SYDNfBjjFTSg95qWiPdJz7PcJ9MZZ7yvihpMm29l",
+          "sources": [
+            "browser:Official Facebook post"
+          ]
         }
       ]
     },
@@ -1617,5 +1633,5 @@
       "last_seen": "2026-12-14"
     }
   ],
-  "updated": "2026-12-14T13:59:04+05:00"
+  "updated": "2026-12-14T14:06:23+05:00"
 }
