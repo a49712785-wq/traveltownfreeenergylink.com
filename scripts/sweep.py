@@ -24,8 +24,13 @@ DATING:
     tracker-assigned date at 07:00 UTC; else our first-seen instant.
   - STALE TRACKER HEADINGS (owner rule, Dec 19 2026): if a tracker's
     newest day heading is older than the fetch date (UTC), that
-    tracker's dates are stale for this run: ignore them and date its
-    links by first-seen instead. Logged per tracker.
+    tracker's dates are stale for this run: ignore them for dating
+    and date its links by first-seen instead. Logged per tracker.
+    Guard (Dec 19 flood fix): a stale tracker's raw section dates
+    still bound the 7-day backfill window — a code sitting under a
+    heading older than the window is an old drop, never revived as
+    a first-seen "today" link. First-seen dating applies only to
+    codes whose raw heading is inside the window (or undated).
   - BACKFILL: any resolving code with a drop date inside the 7-day
     archive window publishes; already-expired ones land in the
     archive (build marks them Expired). Holds exist only for codes
@@ -405,12 +410,15 @@ def sweep(run):
         except Exception as e:
             print(f"  {name}: parse error ({e})")
             continue
-        if newest is not None and newest < today:
-            # STALE HEADING RULE: ignore this tracker's dates this run
-            for v in got.values():
-                v["date"] = None
+        stale = newest is not None and newest < today
+        for v in got.values():
+            v["stale"] = stale
+        if stale:
+            # STALE HEADING RULE: dates untrusted for dating (first-seen
+            # instead), but raw section dates still bound the backfill
+            # window in the pre-filter below.
             print(f"  {name}: STALE heading (newest {newest}) — dating by first-seen")
-            log(f"tt sweep: {name} stale heading (newest {newest} < {today_str}) — tracker dates ignored, first-seen dating")
+            log(f"tt sweep: {name} stale heading (newest {newest} < {today_str}) — tracker dates ignored for dating, first-seen dating; raw dates still bound backfill window")
         parsed[name] = got
         print(f"  {name}: {len(got)} codes "
               f"({sum(1 for v in got.values() if v['date'] == today)} today)")
@@ -427,6 +435,7 @@ def sweep(run):
             key = base.lower()
             slot = by_base.setdefault(key, {"trackers": set(), "amounts": set(),
                                             "rewards": set(), "dates": set(),
+                                            "raw_dates": set(),
                                             "canonical": None, "listed_base": base})
             slot["trackers"].add(name)
             if info["amount"] is not None:
@@ -434,7 +443,9 @@ def sweep(run):
             if info["reward"]:
                 slot["rewards"].add(info["reward"])
             if info["date"]:
-                slot["dates"].add(info["date"])
+                slot["raw_dates"].add(info["date"])
+                if not info.get("stale"):
+                    slot["dates"].add(info["date"])
             if info["code"]:
                 slot["canonical"] = prefer_canonical(slot["canonical"], info["code"])
     # retest resolution-failed holds even if no tracker lists them now
@@ -442,7 +453,7 @@ def sweep(run):
         fs = parse_dt(h.get("first_seen", ""))
         if fs and fs.date() >= window_start and key not in by_base:
             by_base[key] = {"trackers": set(h.get("detail", [])), "amounts": set(),
-                            "rewards": set(), "dates": set(),
+                            "rewards": set(), "dates": set(), "raw_dates": set(),
                             "canonical": h["code"] if "_" in h["code"] else None,
                             "listed_base": base_of(h["code"])}
 
@@ -453,8 +464,10 @@ def sweep(run):
         if key in known:
             continue
         slot = by_base[key]
-        if slot["dates"]:
-            prov = min(slot["dates"])
+        if slot["raw_dates"]:
+            # raw section dates (stale trackers included) bound the
+            # backfill window: an old-heading code is an old drop
+            prov = min(slot["raw_dates"])
         elif key in old_holds:
             fs = parse_dt(old_holds[key].get("first_seen", ""))
             prov = fs.date() if fs else today
@@ -586,6 +599,10 @@ def sweep(run):
 
     log(f"tt sweep: +{len(new_links)} new, {len(holds_out)} held, {len(skipped)} skipped, "
         f"{len(pruned)} pruned, {len(dead)} dead, {n_live} live")
+    if len(new_links) > 25:
+        print(f"  WARNING: {len(new_links)} new links in one sweep is far above the "
+              f"normal daily drop rate — verify before trusting this batch")
+        log(f"tt sweep: WARNING {len(new_links)} new links in one sweep — batch needs verification")
 
     if not run:
         print("  DRY RUN — no files written, no push.")
