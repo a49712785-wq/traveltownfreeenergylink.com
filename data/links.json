@@ -1,6 +1,30 @@
 {
   "days": [
     {
+      "date": "2026-12-20",
+      "links": [
+        {
+          "code": "uiRjz4HO_WA",
+          "amount": 20,
+          "channel": "WhatsApp",
+          "posted_at": "2026-12-20T06:27:38Z",
+          "first_seen": "2026-12-20T06:27:38Z",
+          "tracker_date": null,
+          "checked_at": "2026-12-20T06:27:38Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/uiRjz4HO_WA",
+          "source_url": "https://thetechbasket.com/travel-town-free-energy/",
+          "sources": [
+            "thetechbasket"
+          ],
+          "drop_date": "2026-12-20",
+          "expires_at": "2026-12-23T06:27:38Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "links": [
         {
@@ -11,7 +35,7 @@
           "posted_at": "2026-12-19T08:38:00Z",
           "first_seen": "2026-12-19T08:58:51Z",
           "tracker_date": null,
-          "checked_at": "2026-12-20T00:05:24Z",
+          "checked_at": "2026-12-20T06:27:38Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -21,6 +45,7 @@
             "allloot",
             "browser:Official Facebook post",
             "gamexlite",
+            "gamingroute",
             "mobilegamecentral",
             "rollspingifts",
             "thetechbasket"
@@ -34,7 +59,7 @@
           "posted_at": "2026-12-19T10:56:13Z",
           "first_seen": "2026-12-19T10:56:13Z",
           "tracker_date": "2026-12-19",
-          "checked_at": "2026-12-20T00:05:24Z",
+          "checked_at": "2026-12-20T06:27:38Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -43,6 +68,7 @@
           "sources": [
             "allloot",
             "gamexlite",
+            "gamingroute",
             "rollspingifts",
             "thetechbasket"
           ],
@@ -56,7 +82,7 @@
           "posted_at": "2026-12-19T10:26:00Z",
           "first_seen": "2026-12-19T10:26:00Z",
           "tracker_date": "2026-12-19",
-          "checked_at": "2026-12-20T00:05:24Z",
+          "checked_at": "2026-12-20T06:27:38Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -65,6 +91,7 @@
           "sources": [
             "allloot",
             "gamexlite",
+            "gamingroute",
             "mobilegamecentral",
             "thetechbasket"
           ],
@@ -78,7 +105,7 @@
           "posted_at": "2026-12-19T15:28:05Z",
           "first_seen": "2026-12-19T14:28:11Z",
           "tracker_date": "2026-12-19",
-          "checked_at": "2026-12-20T00:05:24Z",
+          "checked_at": "2026-12-20T06:27:38Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -87,6 +114,7 @@
           "sources": [
             "allloot",
             "gamexlite",
+            "gamingroute",
             "rollspingifts",
             "thetechbasket"
           ],
@@ -105,7 +133,7 @@
           "posted_at": "2026-12-18T22:00:58Z",
           "first_seen": "2026-12-18T00:00:00Z",
           "tracker_date": "2026-12-18",
-          "checked_at": "2026-12-20T00:05:24Z",
+          "checked_at": "2026-12-20T06:27:38Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -114,6 +142,7 @@
           "sources": [
             "allloot",
             "gamexlite",
+            "gamingroute",
             "rollspingifts",
             "thetechbasket"
           ],
@@ -127,7 +156,7 @@
           "posted_at": "2026-12-18T22:00:58Z",
           "first_seen": "2026-12-18T22:00:58Z",
           "tracker_date": "2026-12-18",
-          "checked_at": "2026-12-20T00:05:24Z",
+          "checked_at": "2026-12-20T06:27:38Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -136,6 +165,7 @@
           "sources": [
             "allloot",
             "gamexlite",
+            "gamingroute",
             "thetechbasket"
           ],
           "drop_date": "2026-12-18",
@@ -147,7 +177,7 @@
           "channel": "Facebook",
           "drop_date": "2026-12-18",
           "posted_at": "2026-12-18T14:57:43Z",
-          "checked_at": "2026-12-20T00:05:24Z",
+          "checked_at": "2026-12-20T06:27:38Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -171,7 +201,7 @@
           "posted_at": "2026-12-18T22:00:58Z",
           "first_seen": "2026-12-18T22:00:58Z",
           "tracker_date": "2026-12-18",
-          "checked_at": "2026-12-20T00:05:24Z",
+          "checked_at": "2026-12-20T06:27:38Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -190,7 +220,7 @@
           "channel": "Facebook",
           "drop_date": "2026-12-18",
           "posted_at": "2026-12-18T12:50:40Z",
-          "checked_at": "2026-12-20T00:05:24Z",
+          "checked_at": "2026-12-20T06:27:38Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -219,7 +249,7 @@
           "channel": "Facebook",
           "drop_date": "2026-12-17",
           "posted_at": "2026-12-17T09:06:27Z",
-          "checked_at": "2026-12-20T00:05:24Z",
+          "checked_at": "2026-12-20T06:27:38Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -244,7 +274,7 @@
           "channel": "X",
           "drop_date": "2026-12-17",
           "posted_at": "2026-12-17T12:51:21Z",
-          "checked_at": "2026-12-20T00:05:24Z",
+          "checked_at": "2026-12-20T06:27:38Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -266,7 +296,7 @@
           "posted_at": "2026-12-18T22:00:58Z",
           "first_seen": "2026-12-17T00:00:00Z",
           "tracker_date": "2026-12-17",
-          "checked_at": "2026-12-20T00:05:24Z",
+          "checked_at": "2026-12-20T06:27:38Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -274,6 +304,7 @@
           "source_url": "https://mobilegamecentral.com/freebies/free-travel-town-energy-links-updated-daily/",
           "sources": [
             "allloot",
+            "gamingroute",
             "mobilegamecentral",
             "thetechbasket"
           ],
@@ -286,7 +317,7 @@
           "channel": "X",
           "drop_date": "2026-12-17",
           "posted_at": "2026-12-17T12:51:21Z",
-          "checked_at": "2026-12-20T00:05:24Z",
+          "checked_at": "2026-12-20T06:27:38Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -295,6 +326,7 @@
           "sources": [
             "allloot",
             "gamexlite",
+            "gamingroute",
             "rollspingifts",
             "thetechbasket"
           ],
@@ -309,7 +341,7 @@
           "posted_at": "2026-12-18T22:00:58Z",
           "first_seen": "2026-12-17T00:00:00Z",
           "tracker_date": "2026-12-17",
-          "checked_at": "2026-12-20T00:05:24Z",
+          "checked_at": "2026-12-20T06:27:38Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -318,6 +350,7 @@
           "sources": [
             "allloot",
             "gamexlite",
+            "gamingroute",
             "rollspingifts",
             "thetechbasket"
           ],
@@ -330,7 +363,7 @@
           "channel": "WhatsApp",
           "drop_date": "2026-12-17",
           "posted_at": "2026-12-17T18:51:30Z",
-          "checked_at": "2026-12-20T00:05:24Z",
+          "checked_at": "2026-12-20T06:27:38Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -2295,8 +2328,8 @@
         "gamexlite"
       ],
       "last_seen": "2026-12-20",
-      "last_tested": "2026-12-20T00:05:24Z"
+      "last_tested": "2026-12-20T06:27:38Z"
     }
   ],
-  "updated": "2026-12-20T00:05:24Z"
+  "updated": "2026-12-20T06:27:38Z"
 }

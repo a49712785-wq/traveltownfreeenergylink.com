@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "date": "2026-12-20",
+      "new": 1,
+      "energy": 20,
+      "amounts": [
+        20
+      ],
+      "unknown": 0
+    },
+    {
       "date": "2026-12-19",
       "new": 4,
       "energy": 75,
