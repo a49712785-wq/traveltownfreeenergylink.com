@@ -410,6 +410,14 @@ def sweep(run):
         except Exception as e:
             print(f"  {name}: parse error ({e})")
             continue
+        if name == "mobilegamecentral":
+            # MGC stamps "30 free energy" on every link (template filler,
+            # verified 2026-12-20: uniform 30 across hundreds of codes
+            # whose real amounts are 10/15/20/25) — not per-link data.
+            # Keep MGC for discovery/dates; its amounts never enter the
+            # amount union, so they cannot fake a disagreement.
+            for v in got.values():
+                v["amount"] = None
         stale = newest is not None and newest < today
         for v in got.values():
             v["stale"] = stale
