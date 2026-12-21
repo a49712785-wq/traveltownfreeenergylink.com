@@ -7,7 +7,7 @@
           "code": "E2NuMo3w_FCB",
           "amount": null,
           "channel": "Facebook",
-          "posted_at": "2026-12-21T08:56:12Z",
+          "posted_at": "2026-12-21T08:35:00Z",
           "first_seen": "2026-12-21T08:56:12Z",
           "tracker_date": "2026-12-21",
           "checked_at": "2026-12-21T08:56:12Z",
@@ -15,12 +15,13 @@
           "reward": "Free Energy",
           "source": "official gift link",
           "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/E2NuMo3w_FCB",
-          "source_url": "https://rollspingifts.com/travel-town-free-energy/",
+          "source_url": "https://www.facebook.com/TravelTownGame/",
           "sources": [
-            "rollspingifts"
+            "rollspingifts",
+            "browser:Official Facebook post"
           ],
           "drop_date": "2026-12-21",
-          "expires_at": "2026-12-24T07:00:00Z"
+          "expires_at": "2026-12-24T08:35:00Z"
         }
       ]
     },
