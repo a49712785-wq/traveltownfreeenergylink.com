@@ -7,7 +7,7 @@
           "code": "QSVtlxIY_FCB",
           "amount": null,
           "channel": "Facebook",
-          "posted_at": "2026-12-23T08:56:00Z",
+          "posted_at": "2026-12-23T08:33:00Z",
           "first_seen": "2026-12-23T08:56:00Z",
           "tracker_date": "2026-12-23",
           "checked_at": "2026-12-23T08:56:00Z",
@@ -17,10 +17,11 @@
           "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/QSVtlxIY_FCB",
           "source_url": "https://rollspingifts.com/travel-town-free-energy/",
           "sources": [
-            "rollspingifts"
+            "rollspingifts",
+            "browser:Official Facebook post"
           ],
           "drop_date": "2026-12-23",
-          "expires_at": "2026-12-26T07:00:00Z"
+          "expires_at": "2026-12-26T08:33:00Z"
         }
       ]
     },
