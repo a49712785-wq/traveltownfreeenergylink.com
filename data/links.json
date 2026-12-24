@@ -1,6 +1,30 @@
 {
   "days": [
     {
+      "date": "2026-12-24",
+      "links": [
+        {
+          "code": "1NsTt62l_FCB",
+          "amount": null,
+          "channel": "Facebook",
+          "drop_date": "2026-12-24",
+          "posted_at": "2026-12-24T08:47:00Z",
+          "first_seen": "2026-12-24T08:57:44Z",
+          "tracker_date": null,
+          "checked_at": "2026-12-24T08:57:44Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/1NsTt62l_FCB",
+          "source_url": "https://www.facebook.com/reel/1152577830446473/",
+          "sources": [
+            "browser:Official Facebook post"
+          ],
+          "expires_at": "2026-12-27T08:47:00Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "links": [
         {
@@ -2930,5 +2954,5 @@
       "last_tested": "2026-12-24T08:56:02Z"
     }
   ],
-  "updated": "2026-12-24T08:56:02Z"
+  "updated": "2026-12-24T08:57:44Z"
 }
