@@ -218,10 +218,14 @@ def drop_instant(link):
         p = parse_dt(link.get("posted_at", ""))
         if p:
             return p
+    fs = parse_dt(link.get("first_seen", ""))
     if link.get("tracker_date"):
         d = datetime.strptime(link["tracker_date"], "%Y-%m-%d").replace(tzinfo=UTC)
-        return d + timedelta(hours=7)
-    fs = parse_dt(link.get("first_seen", ""))
+        di = d + timedelta(hours=7)
+        # A tracker heading can never date a drop after we first saw the
+        # link live (Dec 24 rollover: Dec 23 evening link re-dated Dec 24).
+        if fs is None or di <= fs:
+            return di
     if fs:
         return fs
     d = datetime.strptime(link["drop_date"], "%Y-%m-%d").replace(tzinfo=UTC)
