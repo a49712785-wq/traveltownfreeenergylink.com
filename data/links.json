@@ -87,9 +87,9 @@
         },
         {
           "code": "PAoSt5Xt_FCB",
-          "amount": 20,
+          "amount": 30,
           "channel": "Facebook",
-          "posted_at": "2026-12-24T16:28:15Z",
+          "posted_at": "2026-12-24T13:02:00Z",
           "first_seen": "2026-12-24T16:28:15Z",
           "tracker_date": "2026-12-24",
           "checked_at": "2026-12-24T16:56:38Z",
@@ -97,12 +97,13 @@
           "reward": "Free Energy",
           "source": "official gift link",
           "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/PAoSt5Xt_FCB",
-          "source_url": "https://thetechbasket.com/travel-town-free-energy/",
+          "source_url": "https://www.facebook.com/TravelTownGame/posts/pfbid0ycCjzwct9DqCi44yH6z7ciwsqaqidLwtkmpWFEqoGEYzjUHe8QyyoZebf7K2sQyKl",
           "sources": [
-            "thetechbasket"
+            "thetechbasket",
+            "browser:Official Facebook post"
           ],
           "drop_date": "2026-12-24",
-          "expires_at": "2026-12-27T07:00:00Z"
+          "expires_at": "2026-12-27T13:02:00Z"
         },
         {
           "code": "1aXHov1o_WA",
@@ -3067,5 +3068,5 @@
       "last_tested": "2026-12-24T16:56:38Z"
     }
   ],
-  "updated": "2026-12-24T16:56:38Z"
+  "updated": "2026-12-24T17:00:38Z"
 }
