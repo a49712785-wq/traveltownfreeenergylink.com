@@ -124,6 +124,25 @@
           ],
           "drop_date": "2026-12-25",
           "expires_at": "2026-12-28T07:00:00Z"
+        },
+        {
+          "code": "cXfjV5uv_WA",
+          "amount": null,
+          "channel": "Facebook",
+          "drop_date": "2026-12-25",
+          "posted_at": "2026-12-25T13:00:00Z",
+          "first_seen": "2026-12-25T17:04:50Z",
+          "tracker_date": null,
+          "checked_at": "2026-12-25T17:04:50Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/cXfjV5uv_WA",
+          "source_url": "https://www.facebook.com/TravelTownGame",
+          "sources": [
+            "browser:Official Facebook post"
+          ],
+          "expires_at": "2026-12-28T13:00:00Z"
         }
       ]
     },
@@ -3242,5 +3261,5 @@
       "last_tested": "2026-12-25T17:00:14Z"
     }
   ],
-  "updated": "2026-12-25T17:00:14Z"
+  "updated": "2026-12-25T17:04:50Z"
 }
