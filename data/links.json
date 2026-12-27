@@ -23,6 +23,25 @@
           ],
           "drop_date": "2026-12-27",
           "expires_at": "2026-12-30T06:28:14Z"
+        },
+        {
+          "code": "XfvHxG31_FCB",
+          "amount": null,
+          "channel": "Facebook",
+          "drop_date": "2026-12-27",
+          "posted_at": "2026-12-27T09:40:00Z",
+          "first_seen": "2026-12-27T10:00:21Z",
+          "tracker_date": null,
+          "checked_at": "2026-12-27T10:00:21Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/XfvHxG31_FCB",
+          "source_url": "https://www.facebook.com/TravelTownGame/posts/pfbid05Z6G78Xij96eCyNLsGEZZ2DyJULgm5fRi1VXmShc9d4FVCHYxnG3WKmUJsmP4Kpgl",
+          "sources": [
+            "browser:Official Facebook post"
+          ],
+          "expires_at": "2026-12-30T09:40:00Z"
         }
       ]
     },
@@ -3513,5 +3532,5 @@
       "last_tested": "2026-12-27T09:56:13Z"
     }
   ],
-  "updated": "2026-12-27T09:56:13Z"
+  "updated": "2026-12-27T10:00:21Z"
 }
