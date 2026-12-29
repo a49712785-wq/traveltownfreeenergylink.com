@@ -1,6 +1,117 @@
 {
   "days": [
     {
+      "date": "2026-12-29",
+      "links": [
+        {
+          "code": "zmYwDXaj_WA",
+          "amount": 20,
+          "channel": "WhatsApp",
+          "posted_at": "2026-12-29T23:23:43Z",
+          "first_seen": "2026-12-29T23:23:43Z",
+          "tracker_date": "2026-12-29",
+          "checked_at": "2026-12-29T23:23:43Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/zmYwDXaj_WA",
+          "source_url": "https://allloot.com/travel-town-free-energy/",
+          "sources": [
+            "allloot",
+            "rollspingifts",
+            "thetechbasket"
+          ],
+          "drop_date": "2026-12-29",
+          "expires_at": "2027-01-01T07:00:00Z"
+        },
+        {
+          "code": "xB5yF7eD_FCB",
+          "amount": 25,
+          "channel": "Facebook",
+          "posted_at": "2026-12-29T23:23:43Z",
+          "first_seen": "2026-12-29T23:23:43Z",
+          "tracker_date": "2026-12-29",
+          "checked_at": "2026-12-29T23:23:43Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/xB5yF7eD_FCB",
+          "source_url": "https://allloot.com/travel-town-free-energy/",
+          "sources": [
+            "allloot",
+            "mobilegamecentral",
+            "rollspingifts",
+            "thetechbasket"
+          ],
+          "drop_date": "2026-12-29",
+          "expires_at": "2027-01-01T07:00:00Z"
+        },
+        {
+          "code": "RLZVvCnB_TWI",
+          "amount": 10,
+          "channel": "X",
+          "posted_at": "2026-12-29T23:23:43Z",
+          "first_seen": "2026-12-29T23:23:43Z",
+          "tracker_date": "2026-12-29",
+          "checked_at": "2026-12-29T23:23:43Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/RLZVvCnB_TWI",
+          "source_url": "https://allloot.com/travel-town-free-energy/",
+          "sources": [
+            "allloot",
+            "mobilegamecentral",
+            "rollspingifts",
+            "thetechbasket"
+          ],
+          "drop_date": "2026-12-29",
+          "expires_at": "2027-01-01T07:00:00Z"
+        },
+        {
+          "code": "AgAULdLh_FCB",
+          "amount": 20,
+          "channel": "Facebook",
+          "posted_at": "2026-12-29T23:23:43Z",
+          "first_seen": "2026-12-29T23:23:43Z",
+          "tracker_date": "2026-12-29",
+          "checked_at": "2026-12-29T23:23:43Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/AgAULdLh_FCB",
+          "source_url": "https://allloot.com/travel-town-free-energy/",
+          "sources": [
+            "allloot",
+            "mobilegamecentral",
+            "thetechbasket"
+          ],
+          "drop_date": "2026-12-29",
+          "expires_at": "2027-01-01T07:00:00Z"
+        },
+        {
+          "code": "9UtiuLio_INS",
+          "amount": 15,
+          "channel": "Instagram",
+          "posted_at": "2026-12-29T23:23:43Z",
+          "first_seen": "2026-12-29T23:23:43Z",
+          "tracker_date": "2026-12-29",
+          "checked_at": "2026-12-29T23:23:43Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/9UtiuLio_INS",
+          "source_url": "https://allloot.com/travel-town-free-energy/",
+          "sources": [
+            "allloot",
+            "thetechbasket"
+          ],
+          "drop_date": "2026-12-29",
+          "expires_at": "2027-01-01T07:00:00Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "links": [
         {
@@ -11,7 +122,7 @@
           "posted_at": "2026-12-28T09:23:00Z",
           "first_seen": "2026-12-28T10:05:14Z",
           "tracker_date": null,
-          "checked_at": "2026-12-29T06:27:49Z",
+          "checked_at": "2026-12-29T23:23:43Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -33,7 +144,7 @@
           "posted_at": "2026-12-28T13:28:17Z",
           "first_seen": "2026-12-28T13:28:17Z",
           "tracker_date": "2026-12-28",
-          "checked_at": "2026-12-29T06:27:49Z",
+          "checked_at": "2026-12-29T23:23:43Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -54,13 +165,14 @@
           "posted_at": "2026-12-28T21:33:51Z",
           "first_seen": "2026-12-28T21:33:51Z",
           "tracker_date": "2026-12-28",
-          "checked_at": "2026-12-29T06:27:49Z",
+          "checked_at": "2026-12-29T23:23:43Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
           "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/Fdz7vRcH_FCB",
           "source_url": "https://thetechbasket.com/travel-town-free-energy/",
           "sources": [
+            "allloot",
             "thetechbasket"
           ],
           "drop_date": "2026-12-28",
@@ -73,7 +185,7 @@
           "posted_at": "2026-12-28T11:56:52Z",
           "first_seen": "2026-12-28T11:56:52Z",
           "tracker_date": "2026-12-28",
-          "checked_at": "2026-12-29T06:27:49Z",
+          "checked_at": "2026-12-29T23:23:43Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -93,7 +205,7 @@
           "posted_at": "2026-12-28T16:28:35Z",
           "first_seen": "2026-12-28T16:28:35Z",
           "tracker_date": "2026-12-28",
-          "checked_at": "2026-12-29T06:27:49Z",
+          "checked_at": "2026-12-29T23:23:43Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -115,7 +227,7 @@
           "posted_at": "2026-12-28T13:28:17Z",
           "first_seen": "2026-12-28T13:28:17Z",
           "tracker_date": "2026-12-28",
-          "checked_at": "2026-12-29T06:27:49Z",
+          "checked_at": "2026-12-29T23:23:43Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -136,7 +248,7 @@
           "posted_at": "2026-12-28T06:29:40Z",
           "first_seen": "2026-12-28T06:29:40Z",
           "tracker_date": "2026-12-28",
-          "checked_at": "2026-12-29T06:27:49Z",
+          "checked_at": "2026-12-29T23:23:43Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -166,7 +278,7 @@
           "posted_at": "2026-12-27T09:40:00Z",
           "first_seen": "2026-12-27T10:00:21Z",
           "tracker_date": null,
-          "checked_at": "2026-12-29T06:27:49Z",
+          "checked_at": "2026-12-29T23:23:43Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -187,7 +299,7 @@
           "posted_at": "2026-12-27T12:26:30Z",
           "first_seen": "2026-12-27T12:26:30Z",
           "tracker_date": "2026-12-27",
-          "checked_at": "2026-12-29T06:27:49Z",
+          "checked_at": "2026-12-29T23:23:43Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -207,7 +319,7 @@
           "posted_at": "2026-12-27T13:29:31Z",
           "first_seen": "2026-12-27T13:29:31Z",
           "tracker_date": "2026-12-27",
-          "checked_at": "2026-12-29T06:27:49Z",
+          "checked_at": "2026-12-29T23:23:43Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -228,7 +340,7 @@
           "posted_at": "2026-12-27T15:30:11Z",
           "first_seen": "2026-12-27T15:30:11Z",
           "tracker_date": "2026-12-27",
-          "checked_at": "2026-12-29T06:27:49Z",
+          "checked_at": "2026-12-29T23:23:43Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -249,7 +361,7 @@
           "posted_at": "2026-12-27T10:56:17Z",
           "first_seen": "2026-12-27T10:56:17Z",
           "tracker_date": "2026-12-27",
-          "checked_at": "2026-12-29T06:27:49Z",
+          "checked_at": "2026-12-29T23:23:43Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -269,7 +381,7 @@
           "posted_at": "2026-12-27T18:26:19Z",
           "first_seen": "2026-12-27T18:26:19Z",
           "tracker_date": "2026-12-27",
-          "checked_at": "2026-12-29T06:27:49Z",
+          "checked_at": "2026-12-29T23:23:43Z",
           "last_status": "ok",
           "reward": "Tokens Gift",
           "source": "official gift link",
@@ -289,7 +401,7 @@
           "posted_at": "2026-12-27T12:26:30Z",
           "first_seen": "2026-12-27T12:26:30Z",
           "tracker_date": "2026-12-27",
-          "checked_at": "2026-12-29T06:27:49Z",
+          "checked_at": "2026-12-29T23:23:43Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -310,7 +422,7 @@
           "posted_at": "2026-12-27T06:28:14Z",
           "first_seen": "2026-12-27T06:28:14Z",
           "tracker_date": "2026-12-27",
-          "checked_at": "2026-12-29T06:27:49Z",
+          "checked_at": "2026-12-29T23:23:43Z",
           "last_status": "ok",
           "reward": "Free Energy",
           "source": "official gift link",
@@ -3775,7 +3887,7 @@
         "mobilegamecentral"
       ],
       "last_seen": "2026-12-29",
-      "last_tested": "2026-12-29T06:27:49Z"
+      "last_tested": "2026-12-29T23:23:43Z"
     },
     {
       "code": "Fdz7vRkP",
@@ -3785,7 +3897,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-29",
-      "last_tested": "2026-12-29T06:27:49Z"
+      "last_tested": "2026-12-29T23:23:43Z"
     },
     {
       "code": "GN114bWX",
@@ -3795,7 +3907,7 @@
         "gamexlite"
       ],
       "last_seen": "2026-12-29",
-      "last_tested": "2026-12-29T06:27:49Z"
+      "last_tested": "2026-12-29T23:23:43Z"
     },
     {
       "code": "ppy6io4q",
@@ -3805,7 +3917,7 @@
         "rollspingifts"
       ],
       "last_seen": "2026-12-29",
-      "last_tested": "2026-12-29T06:27:49Z"
+      "last_tested": "2026-12-29T23:23:43Z"
     },
     {
       "code": "sif7oaf2",
@@ -3815,7 +3927,7 @@
         "rollspingifts"
       ],
       "last_seen": "2026-12-29",
-      "last_tested": "2026-12-29T06:27:49Z"
+      "last_tested": "2026-12-29T23:23:43Z"
     },
     {
       "code": "XfvHx85Q",
@@ -3825,7 +3937,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-29",
-      "last_tested": "2026-12-29T06:27:49Z"
+      "last_tested": "2026-12-29T23:23:43Z"
     },
     {
       "code": "XfvHxG99",
@@ -3835,7 +3947,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-29",
-      "last_tested": "2026-12-29T06:27:49Z"
+      "last_tested": "2026-12-29T23:23:43Z"
     },
     {
       "code": "Xt2iy60W",
@@ -3845,8 +3957,28 @@
         "gamexlite"
       ],
       "last_seen": "2026-12-29",
-      "last_tested": "2026-12-29T06:27:49Z"
+      "last_tested": "2026-12-29T23:23:43Z"
+    },
+    {
+      "code": "zmYwDX87",
+      "first_seen": "2026-12-29T23:23:43Z",
+      "reason": "resolution-failed",
+      "detail": [
+        "thetechbasket"
+      ],
+      "last_seen": "2026-12-29",
+      "last_tested": "2026-12-29T23:23:43Z"
+    },
+    {
+      "code": "zmYwDXO9",
+      "first_seen": "2026-12-29T23:23:43Z",
+      "reason": "resolution-failed",
+      "detail": [
+        "thetechbasket"
+      ],
+      "last_seen": "2026-12-29",
+      "last_tested": "2026-12-29T23:23:43Z"
     }
   ],
-  "updated": "2026-12-29T06:27:49Z"
+  "updated": "2026-12-29T23:23:43Z"
 }
