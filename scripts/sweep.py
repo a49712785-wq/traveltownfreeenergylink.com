@@ -92,6 +92,9 @@ TRACKERS = {
     "rollspingifts": "https://rollspingifts.com/travel-town-free-energy/",
     "gamexlite": "https://gamexlite.com/travel-town-free-energy-links/",
     "mobilegamecentral": "https://mobilegamecentral.com/freebies/free-travel-town-energy-links-updated-daily/",
+    "appgamer": "https://www.appgamer.com/travel-town-free-energy-links",
+    "supercheats": "https://www.supercheats.com/travel-town-codes",
+    "updatecrazy": "https://updatecrazy.com/travel-town-free-energy-links/",
 }
 API = "https://api.traveltowngame.net/public/rewardLinks/getLink/{}"
 SHORT = "https://travel-town-app.com/{}"
@@ -363,10 +366,56 @@ def parse_generic(html, today):
                          "amount": amount, "reward": None, "date": cur}
     return out, newest
 
+def parse_dated_list(html, today):
+    """AppGamer / SuperCheats: h3 date sections, getLink anchors whose
+    label carries the amount. Added Dec 31, 2026 after their Dec 30
+    WhatsApp links were missing from every existing discovery source."""
+    out, newest = {}, None
+    blocks = re.split(r'(?=<h3[\s>])', html)
+    cur = None
+    for blk in blocks:
+        hm = re.search(r"<h3[^>]*>(.*?)</h3>", blk, re.S)
+        if hm:
+            htxt = re.sub(r"<[^>]+>", " ", hm.group(1))
+            d = parse_month_day(htxt, today)
+            if d:
+                cur = d
+                if newest is None or cur > newest:
+                    newest = cur
+        for m in re.finditer(r'<a[^>]+href="[^"]*getLink/([A-Za-z0-9]+_[A-Z]+)"[^>]*>(.*?)</a>', blk, re.S):
+            code = m.group(1)
+            label = re.sub(r"<[^>]+>", " ", m.group(2))
+            am = re.search(r"(\d+)\s*(?:free\s+)?energy", label, re.I)
+            amount = int(am.group(1)) if am else None
+            reward = None if (am or "energy" in label.lower()) else label.strip() or None
+            out.setdefault(base_of(code), {"code": code, "amount": amount,
+                                           "reward": reward, "date": cur})
+    return out, newest
+
+def parse_updatecrazy(html, today):
+    """UpdateCrazy cards: data-u="<code>" with amount + date in the card.
+    Carried all 7 Dec 30, 2026 links first; fetchable from this machine
+    while AppGamer/SuperCheats return 403 to curl."""
+    out, newest = {}, None
+    for m in re.finditer(r'data-u="([A-Za-z0-9]+_[A-Z]+)"', html):
+        code = m.group(1)
+        seg = html[m.start():m.start() + 600]
+        txt = re.sub(r"<[^>]+>", " ", seg)
+        am = re.search(r"(\d+)\s*energy", txt, re.I)
+        amount = int(am.group(1)) if am else None
+        date = parse_month_day(txt, today)
+        if date and (newest is None or date > newest):
+            newest = date
+        out.setdefault(base_of(code), {"code": code, "amount": amount,
+                                       "reward": None, "date": date})
+    return out, newest
+
 PARSERS = {"allloot": parse_allloot,
            "gamingroute": parse_gamingroute, "thetechbasket": parse_thetechbasket,
            "rollspingifts": parse_rollspingifts,
-           "gamexlite": parse_generic, "mobilegamecentral": parse_generic}
+           "gamexlite": parse_generic, "mobilegamecentral": parse_generic,
+           "appgamer": parse_dated_list, "supercheats": parse_dated_list,
+           "updatecrazy": parse_updatecrazy}
 
 # ---------------------------------------------------------------- sweep
 def sweep(run):
@@ -496,6 +545,18 @@ def sweep(run):
             to_resolve[key] = base_of(slot["canonical"]) if slot["canonical"] else slot["listed_base"]
     print(f"  resolving {len(to_resolve)} candidates...", flush=True)
     resolved = resolve_many(to_resolve.values())
+    # ORACLE HEALTH (Dec 31, 2026): the short-link host started failing
+    # every code from this machine, including already-live ones, which
+    # silently held real Dec 30 links. Probe known live codes first;
+    # if all fail, the oracle route is blocked, not the codes.
+    live_probe = [l for l in known.values()
+                  if parse_dt(l.get("expires_at", "")) and now < parse_dt(l["expires_at"])][:3]
+    probe = resolve_many([base_of(l["code"]) for l in live_probe]) if live_probe else {}
+    oracle_blocked = bool(live_probe) and not any(ok for ok, _ in probe.values())
+    if oracle_blocked:
+        print("  ALERT: short-link oracle blocked — known live codes also fail; "
+              "using 2-source discovery fallback for suffixed candidates")
+        log("tt sweep: ALERT short-link oracle blocked (known live codes fail) — 2-source fallback active")
     for key, slot in sorted(by_base.items()):
         if key in known:
             # already-live check first: merge, never hold
@@ -513,6 +574,14 @@ def sweep(run):
             continue
         canon_base = to_resolve[key]
         ok, full = resolved.get(canon_base, (False, None))
+        if (not ok and oracle_blocked and slot["canonical"]
+                and len(slot["trackers"]) >= 2
+                and slot["trackers"] & {"appgamer", "supercheats", "updatecrazy"}):
+            # Fallback only while the oracle is provably blocked and two
+            # independent discovery sources carry the same suffixed code.
+            ok, full = True, slot["canonical"]
+            print(f"  fallback publish {full} via {sorted(slot['trackers'])} (oracle blocked)")
+            log(f"tt sweep: fallback publish {full} via {sorted(slot['trackers'])} (oracle blocked)")
         if not ok:
             held.append((canon_base, "resolution-failed", sorted(slot["trackers"])))
             continue
@@ -553,6 +622,8 @@ def sweep(run):
         if ok:
             l["checked_at"] = iso_z(now)
             l["last_status"] = "ok"
+        elif oracle_blocked:
+            pass  # check route blocked; status unknown, never "dead"
         else:
             l["last_status"] = "dead"
             dead.append(l["code"])
