@@ -1,6 +1,30 @@
 {
   "days": [
     {
+      "date": "2026-12-31",
+      "links": [
+        {
+          "code": "PzwqpCNr_TWI",
+          "amount": null,
+          "channel": "X",
+          "posted_at": "2026-12-31T11:43:00Z",
+          "first_seen": "2026-12-31T11:43:00Z",
+          "tracker_date": "2026-12-31",
+          "checked_at": "2026-12-31T11:59:11Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/PzwqpCNr_TWI",
+          "source_url": "https://travel-town-app.com/PzwqpCNr",
+          "sources": [
+            "worker-caught"
+          ],
+          "drop_date": "2026-12-31",
+          "expires_at": "2027-01-03T07:00:00Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "links": [
         {
@@ -4247,5 +4271,5 @@
       "last_tested": "2026-12-31T11:43:15Z"
     }
   ],
-  "updated": "2026-12-31T11:43:15Z"
+  "updated": "2026-12-31T11:59:11Z"
 }
