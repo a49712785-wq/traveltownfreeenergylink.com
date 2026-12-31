@@ -111,6 +111,44 @@
           ],
           "drop_date": "2026-12-31",
           "expires_at": "2027-01-03T07:00:00Z"
+        },
+        {
+          "code": "RlCwjQRE_WA",
+          "amount": 20,
+          "channel": "WhatsApp",
+          "posted_at": "2026-12-31T19:00:00Z",
+          "first_seen": "2026-12-31T20:10:00Z",
+          "tracker_date": "2026-12-31",
+          "checked_at": "2026-12-31T20:22:26Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/RlCwjQRE_WA",
+          "source_url": "https://travel-town-app.com/RlCwjQRE",
+          "sources": [
+            "owner-approved"
+          ],
+          "drop_date": "2026-12-31",
+          "expires_at": "2027-01-03T07:00:00Z"
+        },
+        {
+          "code": "UsefrEev_WA",
+          "amount": null,
+          "channel": "WhatsApp",
+          "posted_at": "2026-12-31T19:00:00Z",
+          "first_seen": "2026-12-31T20:10:00Z",
+          "tracker_date": "2026-12-31",
+          "checked_at": "2026-12-31T20:22:26Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/UsefrEev_WA",
+          "source_url": "https://travel-town-app.com/UsefrEev",
+          "sources": [
+            "owner-approved"
+          ],
+          "drop_date": "2026-12-31",
+          "expires_at": "2027-01-03T07:00:00Z"
         }
       ]
     },
@@ -4261,16 +4299,6 @@
       "last_tested": "2026-12-31T20:12:55Z"
     },
     {
-      "code": "RlCwjQRE",
-      "first_seen": "2026-12-31T19:37:28Z",
-      "reason": "resolution-failed",
-      "detail": [
-        "updatecrazy"
-      ],
-      "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T20:12:55Z"
-    },
-    {
       "code": "rWcdJxLL",
       "first_seen": "2026-12-30T15:38:00Z",
       "reason": "resolution-failed",
@@ -4306,16 +4334,6 @@
       "reason": "resolution-failed",
       "detail": [
         "rollspingifts"
-      ],
-      "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T20:12:55Z"
-    },
-    {
-      "code": "UsefrEev",
-      "first_seen": "2026-12-31T19:37:28Z",
-      "reason": "resolution-failed",
-      "detail": [
-        "updatecrazy"
       ],
       "last_seen": "2026-12-31",
       "last_tested": "2026-12-31T20:12:55Z"
@@ -4371,5 +4389,5 @@
       "last_tested": "2026-12-31T20:12:55Z"
     }
   ],
-  "updated": "2026-12-31T20:12:55Z"
+  "updated": "2026-12-31T20:22:26Z"
 }
