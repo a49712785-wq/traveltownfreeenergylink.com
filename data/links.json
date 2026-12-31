@@ -4,6 +4,27 @@
       "date": "2026-12-31",
       "links": [
         {
+          "code": "hkrNCk7k_FCB",
+          "amount": 25,
+          "channel": "Facebook",
+          "posted_at": "2026-12-31T12:10:00Z",
+          "first_seen": "2026-12-31T12:10:00Z",
+          "tracker_date": "2026-12-31",
+          "checked_at": "2026-12-31T12:15:18Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/hkrNCk7k_FCB",
+          "source_url": "https://travel-town-app.com/hkrNCk7k",
+          "sources": [
+            "mobilegamecentral",
+            "updatecrazy",
+            "worker-caught"
+          ],
+          "drop_date": "2026-12-31",
+          "expires_at": "2027-01-03T07:00:00Z"
+        },
+        {
           "code": "PzwqpCNr_TWI",
           "amount": null,
           "channel": "X",
@@ -18,6 +39,7 @@
           "source_url": "https://travel-town-app.com/PzwqpCNr",
           "sources": [
             "gamexlite",
+            "mobilegamecentral",
             "rollspingifts",
             "updatecrazy",
             "worker-caught"
@@ -39,25 +61,8 @@
           "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/MyPFODBh_WA",
           "source_url": "https://travel-town-app.com/MyPFODBh",
           "sources": [
-            "worker-caught"
-          ],
-          "drop_date": "2026-12-31",
-          "expires_at": "2027-01-03T07:00:00Z"
-        },
-        {
-          "code": "hkrNCk7k_FCB",
-          "amount": null,
-          "channel": "Facebook",
-          "posted_at": "2026-12-31T12:10:00Z",
-          "first_seen": "2026-12-31T12:10:00Z",
-          "tracker_date": "2026-12-31",
-          "checked_at": "2026-12-31T12:15:18Z",
-          "last_status": "ok",
-          "reward": "Free Energy",
-          "source": "official gift link",
-          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/hkrNCk7k_FCB",
-          "source_url": "https://travel-town-app.com/hkrNCk7k",
-          "sources": [
+            "mobilegamecentral",
+            "updatecrazy",
             "worker-caught"
           ],
           "drop_date": "2026-12-31",
@@ -4179,7 +4184,7 @@
         "mobilegamecentral"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T12:13:28Z"
+      "last_tested": "2026-12-31T12:36:54Z"
     },
     {
       "code": "Fdz7vRkP",
@@ -4189,7 +4194,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T12:13:28Z"
+      "last_tested": "2026-12-31T12:36:54Z"
     },
     {
       "code": "GN114bWX",
@@ -4199,27 +4204,7 @@
         "gamexlite"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T12:13:28Z"
-    },
-    {
-      "code": "hkrNCk7k",
-      "first_seen": "2026-12-31T12:10:23Z",
-      "reason": "resolution-failed",
-      "detail": [
-        "updatecrazy"
-      ],
-      "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T12:13:28Z"
-    },
-    {
-      "code": "MyPFODBh",
-      "first_seen": "2026-12-31T12:10:23Z",
-      "reason": "resolution-failed",
-      "detail": [
-        "updatecrazy"
-      ],
-      "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T12:13:28Z"
+      "last_tested": "2026-12-31T12:36:54Z"
     },
     {
       "code": "ppy6io4q",
@@ -4229,7 +4214,7 @@
         "rollspingifts"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T12:13:28Z"
+      "last_tested": "2026-12-31T12:36:54Z"
     },
     {
       "code": "rWcdJxLL",
@@ -4239,7 +4224,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T12:13:28Z"
+      "last_tested": "2026-12-31T12:36:54Z"
     },
     {
       "code": "rWcdVk05",
@@ -4249,7 +4234,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T12:13:28Z"
+      "last_tested": "2026-12-31T12:36:54Z"
     },
     {
       "code": "rWcdVk09",
@@ -4259,7 +4244,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T12:13:28Z"
+      "last_tested": "2026-12-31T12:36:54Z"
     },
     {
       "code": "sif7oaf2",
@@ -4269,7 +4254,7 @@
         "rollspingifts"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T12:13:28Z"
+      "last_tested": "2026-12-31T12:36:54Z"
     },
     {
       "code": "XfvHx85Q",
@@ -4279,7 +4264,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T12:13:28Z"
+      "last_tested": "2026-12-31T12:36:54Z"
     },
     {
       "code": "XfvHxG99",
@@ -4289,7 +4274,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T12:13:28Z"
+      "last_tested": "2026-12-31T12:36:54Z"
     },
     {
       "code": "Xt2iy60W",
@@ -4299,7 +4284,7 @@
         "gamexlite"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T12:13:28Z"
+      "last_tested": "2026-12-31T12:36:54Z"
     },
     {
       "code": "zmYwDX87",
@@ -4309,7 +4294,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T12:13:28Z"
+      "last_tested": "2026-12-31T12:36:54Z"
     },
     {
       "code": "zmYwDXO9",
@@ -4319,8 +4304,8 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T12:13:28Z"
+      "last_tested": "2026-12-31T12:36:54Z"
     }
   ],
-  "updated": "2026-12-31T12:15:18Z"
+  "updated": "2026-12-31T12:36:54Z"
 }

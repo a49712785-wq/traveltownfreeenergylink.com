@@ -3,9 +3,11 @@
     {
       "date": "2026-12-31",
       "new": 3,
-      "energy": 0,
-      "amounts": [],
-      "unknown": 3
+      "energy": 25,
+      "amounts": [
+        25
+      ],
+      "unknown": 2
     },
     {
       "date": "2026-12-30",
