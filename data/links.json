@@ -19,6 +19,7 @@
           "sources": [
             "allloot",
             "gamexlite",
+            "gamingroute",
             "owner-approved",
             "thetechbasket",
             "updatecrazy"
@@ -41,6 +42,7 @@
           "source_url": "https://mobilegamecentral.com/freebies/free-travel-town-energy-links-updated-daily/",
           "sources": [
             "allloot",
+            "gamingroute",
             "mobilegamecentral",
             "thetechbasket",
             "updatecrazy"
@@ -64,6 +66,7 @@
           "sources": [
             "allloot",
             "gamexlite",
+            "thetechbasket",
             "updatecrazy"
           ],
           "drop_date": "2026-12-30",
@@ -129,6 +132,7 @@
           "sources": [
             "allloot",
             "gamexlite",
+            "gamingroute",
             "rollspingifts",
             "thetechbasket",
             "updatecrazy"
@@ -297,6 +301,7 @@
           "sources": [
             "allloot",
             "gamexlite",
+            "gamingroute",
             "thetechbasket",
             "updatecrazy"
           ],
@@ -326,6 +331,7 @@
             "allloot",
             "browser:Official Facebook post",
             "gamexlite",
+            "gamingroute",
             "rollspingifts",
             "thetechbasket",
             "updatecrazy"
@@ -348,6 +354,7 @@
           "sources": [
             "allloot",
             "gamexlite",
+            "gamingroute",
             "thetechbasket",
             "updatecrazy"
           ],
@@ -411,6 +418,7 @@
           "sources": [
             "allloot",
             "gamexlite",
+            "gamingroute",
             "rollspingifts",
             "thetechbasket",
             "updatecrazy"
@@ -434,6 +442,7 @@
           "sources": [
             "allloot",
             "gamexlite",
+            "gamingroute",
             "thetechbasket",
             "updatecrazy"
           ],
@@ -4105,7 +4114,7 @@
         "mobilegamecentral"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T00:05:43Z"
+      "last_tested": "2026-12-31T06:26:27Z"
     },
     {
       "code": "Fdz7vRkP",
@@ -4115,7 +4124,17 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T00:05:43Z"
+      "last_tested": "2026-12-31T06:26:27Z"
+    },
+    {
+      "code": "GN114bWX",
+      "first_seen": "2026-12-31T06:26:27Z",
+      "reason": "resolution-failed",
+      "detail": [
+        "gamexlite"
+      ],
+      "last_seen": "2026-12-31",
+      "last_tested": "2026-12-31T06:26:27Z"
     },
     {
       "code": "ppy6io4q",
@@ -4125,7 +4144,7 @@
         "rollspingifts"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T00:05:43Z"
+      "last_tested": "2026-12-31T06:26:27Z"
     },
     {
       "code": "rWcdJxLL",
@@ -4135,7 +4154,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T00:05:43Z"
+      "last_tested": "2026-12-31T06:26:27Z"
     },
     {
       "code": "rWcdVk05",
@@ -4145,7 +4164,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T00:05:43Z"
+      "last_tested": "2026-12-31T06:26:27Z"
     },
     {
       "code": "rWcdVk09",
@@ -4155,7 +4174,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T00:05:43Z"
+      "last_tested": "2026-12-31T06:26:27Z"
     },
     {
       "code": "sif7oaf2",
@@ -4165,7 +4184,7 @@
         "rollspingifts"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T00:05:43Z"
+      "last_tested": "2026-12-31T06:26:27Z"
     },
     {
       "code": "XfvHx85Q",
@@ -4175,7 +4194,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T00:05:43Z"
+      "last_tested": "2026-12-31T06:26:27Z"
     },
     {
       "code": "XfvHxG99",
@@ -4185,7 +4204,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T00:05:43Z"
+      "last_tested": "2026-12-31T06:26:27Z"
     },
     {
       "code": "Xt2iy60W",
@@ -4195,7 +4214,7 @@
         "gamexlite"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T00:05:43Z"
+      "last_tested": "2026-12-31T06:26:27Z"
     },
     {
       "code": "zmYwDX87",
@@ -4205,7 +4224,7 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T00:05:43Z"
+      "last_tested": "2026-12-31T06:26:27Z"
     },
     {
       "code": "zmYwDXO9",
@@ -4215,8 +4234,8 @@
         "thetechbasket"
       ],
       "last_seen": "2026-12-31",
-      "last_tested": "2026-12-31T00:05:43Z"
+      "last_tested": "2026-12-31T06:26:27Z"
     }
   ],
-  "updated": "2026-12-31T00:05:43Z"
+  "updated": "2026-12-31T06:26:27Z"
 }
