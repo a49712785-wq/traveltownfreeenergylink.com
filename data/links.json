@@ -24,6 +24,44 @@
           ],
           "drop_date": "2026-12-31",
           "expires_at": "2027-01-03T07:00:00Z"
+        },
+        {
+          "code": "MyPFODBh_WA",
+          "amount": null,
+          "channel": "WhatsApp",
+          "posted_at": "2026-12-31T12:10:00Z",
+          "first_seen": "2026-12-31T12:10:00Z",
+          "tracker_date": "2026-12-31",
+          "checked_at": "2026-12-31T12:15:18Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/MyPFODBh_WA",
+          "source_url": "https://travel-town-app.com/MyPFODBh",
+          "sources": [
+            "worker-caught"
+          ],
+          "drop_date": "2026-12-31",
+          "expires_at": "2027-01-03T07:00:00Z"
+        },
+        {
+          "code": "hkrNCk7k_FCB",
+          "amount": null,
+          "channel": "Facebook",
+          "posted_at": "2026-12-31T12:10:00Z",
+          "first_seen": "2026-12-31T12:10:00Z",
+          "tracker_date": "2026-12-31",
+          "checked_at": "2026-12-31T12:15:18Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/hkrNCk7k_FCB",
+          "source_url": "https://travel-town-app.com/hkrNCk7k",
+          "sources": [
+            "worker-caught"
+          ],
+          "drop_date": "2026-12-31",
+          "expires_at": "2027-01-03T07:00:00Z"
         }
       ]
     },
@@ -4284,5 +4322,5 @@
       "last_tested": "2026-12-31T12:13:28Z"
     }
   ],
-  "updated": "2026-12-31T12:13:28Z"
+  "updated": "2026-12-31T12:15:18Z"
 }
