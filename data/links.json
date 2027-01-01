@@ -4,8 +4,48 @@
       "date": "2027-01-01",
       "links": [
         {
+          "code": "uEUI0apy_INS",
+          "amount": 15,
+          "channel": "Instagram",
+          "posted_at": "2027-01-01T15:21:57Z",
+          "first_seen": "2027-01-01T15:21:57Z",
+          "tracker_date": "2027-01-01",
+          "checked_at": "2027-01-01T15:21:57Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/uEUI0apy_INS",
+          "source_url": "https://gamexlite.com/travel-town-free-energy-links/",
+          "sources": [
+            "gamexlite",
+            "updatecrazy"
+          ],
+          "drop_date": "2027-01-01",
+          "expires_at": "2027-01-04T07:00:00Z"
+        },
+        {
+          "code": "hY2TRgVW_WA",
+          "amount": 20,
+          "channel": "WhatsApp",
+          "posted_at": "2027-01-01T15:21:57Z",
+          "first_seen": "2027-01-01T11:10:31Z",
+          "tracker_date": "2027-01-01",
+          "checked_at": "2027-01-01T15:21:57Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/hY2TRgVW_WA",
+          "source_url": "https://thetechbasket.com/travel-town-free-energy/",
+          "sources": [
+            "thetechbasket",
+            "updatecrazy"
+          ],
+          "drop_date": "2027-01-01",
+          "expires_at": "2027-01-04T07:00:00Z"
+        },
+        {
           "code": "eL0Lch7h_FCB",
-          "amount": null,
+          "amount": 25,
           "channel": "Facebook",
           "posted_at": "2027-01-01T10:09:47Z",
           "first_seen": "2027-01-01T09:36:55Z",
@@ -18,6 +58,28 @@
           "source_url": "https://mobilegamecentral.com/freebies/free-travel-town-energy-links-updated-daily/",
           "sources": [
             "mobilegamecentral",
+            "thetechbasket",
+            "updatecrazy"
+          ],
+          "drop_date": "2027-01-01",
+          "expires_at": "2027-01-04T07:00:00Z"
+        },
+        {
+          "code": "dpp6BYpV_TWI",
+          "amount": null,
+          "channel": "X",
+          "posted_at": "2027-01-01T15:21:57Z",
+          "first_seen": "2027-01-01T11:10:31Z",
+          "tracker_date": "2027-01-01",
+          "checked_at": "2027-01-01T15:21:57Z",
+          "last_status": "ok",
+          "reward": "Free Energy",
+          "source": "official gift link",
+          "url": "https://api.traveltowngame.net/public/rewardLinks/getLink/dpp6BYpV_TWI",
+          "source_url": "https://gamexlite.com/travel-town-free-energy-links/",
+          "sources": [
+            "gamexlite",
+            "rollspingifts",
             "updatecrazy"
           ],
           "drop_date": "2027-01-01",
@@ -4292,18 +4354,7 @@
         "mobilegamecentral"
       ],
       "last_seen": "2027-01-01",
-      "last_tested": "2027-01-01T11:36:52Z"
-    },
-    {
-      "code": "dpp6BYpV",
-      "first_seen": "2027-01-01T11:10:31Z",
-      "reason": "resolution-failed",
-      "detail": [
-        "gamexlite",
-        "rollspingifts"
-      ],
-      "last_seen": "2027-01-01",
-      "last_tested": "2027-01-01T11:36:52Z"
+      "last_tested": "2027-01-01T15:21:57Z"
     },
     {
       "code": "Fdz7vRkP",
@@ -4313,7 +4364,7 @@
         "thetechbasket"
       ],
       "last_seen": "2027-01-01",
-      "last_tested": "2027-01-01T11:36:52Z"
+      "last_tested": "2027-01-01T15:21:57Z"
     },
     {
       "code": "GN114bWX",
@@ -4323,17 +4374,7 @@
         "gamexlite"
       ],
       "last_seen": "2027-01-01",
-      "last_tested": "2027-01-01T11:36:52Z"
-    },
-    {
-      "code": "hY2TRgVW",
-      "first_seen": "2027-01-01T11:10:31Z",
-      "reason": "resolution-failed",
-      "detail": [
-        "updatecrazy"
-      ],
-      "last_seen": "2027-01-01",
-      "last_tested": "2027-01-01T11:36:52Z"
+      "last_tested": "2027-01-01T15:21:57Z"
     },
     {
       "code": "ppy6io4q",
@@ -4343,7 +4384,7 @@
         "rollspingifts"
       ],
       "last_seen": "2027-01-01",
-      "last_tested": "2027-01-01T11:36:52Z"
+      "last_tested": "2027-01-01T15:21:57Z"
     },
     {
       "code": "rWcdJxLL",
@@ -4353,7 +4394,7 @@
         "thetechbasket"
       ],
       "last_seen": "2027-01-01",
-      "last_tested": "2027-01-01T11:36:52Z"
+      "last_tested": "2027-01-01T15:21:57Z"
     },
     {
       "code": "rWcdVk05",
@@ -4363,7 +4404,7 @@
         "thetechbasket"
       ],
       "last_seen": "2027-01-01",
-      "last_tested": "2027-01-01T11:36:52Z"
+      "last_tested": "2027-01-01T15:21:57Z"
     },
     {
       "code": "rWcdVk09",
@@ -4373,7 +4414,7 @@
         "thetechbasket"
       ],
       "last_seen": "2027-01-01",
-      "last_tested": "2027-01-01T11:36:52Z"
+      "last_tested": "2027-01-01T15:21:57Z"
     },
     {
       "code": "UsefrEt0",
@@ -4383,7 +4424,27 @@
         "thetechbasket"
       ],
       "last_seen": "2027-01-01",
-      "last_tested": "2027-01-01T11:36:52Z"
+      "last_tested": "2027-01-01T15:21:57Z"
+    },
+    {
+      "code": "UsefrLsg",
+      "first_seen": "2027-01-01T15:21:57Z",
+      "reason": "resolution-failed",
+      "detail": [
+        "thetechbasket"
+      ],
+      "last_seen": "2027-01-01",
+      "last_tested": "2027-01-01T15:21:57Z"
+    },
+    {
+      "code": "wn9kgpxr",
+      "first_seen": "2027-01-01T15:21:57Z",
+      "reason": "resolution-failed",
+      "detail": [
+        "updatecrazy"
+      ],
+      "last_seen": "2027-01-01",
+      "last_tested": "2027-01-01T15:21:57Z"
     },
     {
       "code": "XfvHx85Q",
@@ -4393,7 +4454,7 @@
         "thetechbasket"
       ],
       "last_seen": "2027-01-01",
-      "last_tested": "2027-01-01T11:36:52Z"
+      "last_tested": "2027-01-01T15:21:57Z"
     },
     {
       "code": "XfvHxG99",
@@ -4403,7 +4464,7 @@
         "thetechbasket"
       ],
       "last_seen": "2027-01-01",
-      "last_tested": "2027-01-01T11:36:52Z"
+      "last_tested": "2027-01-01T15:21:57Z"
     },
     {
       "code": "zmYwDX87",
@@ -4413,7 +4474,7 @@
         "thetechbasket"
       ],
       "last_seen": "2027-01-01",
-      "last_tested": "2027-01-01T11:36:52Z"
+      "last_tested": "2027-01-01T15:21:57Z"
     },
     {
       "code": "zmYwDXO9",
@@ -4423,8 +4484,8 @@
         "thetechbasket"
       ],
       "last_seen": "2027-01-01",
-      "last_tested": "2027-01-01T11:36:52Z"
+      "last_tested": "2027-01-01T15:21:57Z"
     }
   ],
-  "updated": "2027-01-01T11:36:52Z"
+  "updated": "2027-01-01T15:21:57Z"
 }

@@ -2,9 +2,13 @@
   "entries": [
     {
       "date": "2027-01-01",
-      "new": 1,
-      "energy": 0,
-      "amounts": [],
+      "new": 4,
+      "energy": 60,
+      "amounts": [
+        15,
+        20,
+        25
+      ],
       "unknown": 1
     },
     {
